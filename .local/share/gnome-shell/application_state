@@ -1,10 +1,10 @@
 <?xml version="1.0"?>
 <application-state>
   <context id="">
-    <application id="firefox_firefox.desktop" score="55" last-seen="1762350012"/>
+    <application id="firefox_firefox.desktop" score="233" last-seen="1762353171"/>
     <application id="org.gnome.Nautilus.desktop" score="3" last-seen="1762265633"/>
     <application id="gnome-control-center.desktop" score="7" last-seen="1762266094"/>
-    <application id="org.gnome.Terminal.desktop" score="1076" last-seen="1762350422"/>
+    <application id="org.gnome.Terminal.desktop" score="1278" last-seen="1762353197"/>
     <application id="update-manager.desktop" score="1" last-seen="1762180927"/>
   </context>
 </application-state>

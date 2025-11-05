@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="chrome://browser/content/contentSearchUI.css" />
     <link rel="stylesheet" href="chrome://newtab/content/css/activity-stream.css" />
   </head>
-  <!-- Cached: Wed, 05 Nov 2025 14:02:20 GMT -->
+  <!-- Cached: Wed, 05 Nov 2025 14:32:31 GMT -->
   <body class="activity-stream">
     <div id="header-asrouter-container" role="presentation"></div>
     <div id="root">
@@ -105,7 +105,7 @@
         showNotifications: true
       }
     }, &quot;ActivityStream:Content&quot;));
-  }" className="submit-report-btn"></moz-button></moz-button-group></form></dialog><div class="discovery-stream ds-layout ds-layout-topsites"><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div class="ds-top-sites"><section class="collapsible-section top-sites" data-section-id="topsites"><div class="section-top-bar"><h2 class="section-title-container " style="visibility:hidden"><span class="section-title"><span data-l10n-id="newtab-section-header-topsites"></span></span></h2></div><div><div class="top-sites-list-wrapper"><ul role="group" aria-label="Shortcuts" class="top-sites-list"><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://github.com/settings/keys" tabindex="0" draggable="true" data-is-sponsored-link="false" aria-label="SSH and GPG keys" title="SSH and GPG keys" data-l10n-args="{&quot;title&quot;:&quot;SSH and GPG keys&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="S"><div class="top-site-icon rich-icon" style="background-image:url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNiAwQzcuMTYgMCAwIDcuMTYgMCAxNkMwIDIzLjA4IDQuNTggMjkuMDYgMTAuOTQgMzEuMThDMTEuNzQgMzEuMzIgMTIuMDQgMzAuODQgMTIuMDQgMzAuNDJDMTIuMDQgMzAuMDQgMTIuMDIgMjguNzggMTIuMDIgMjcuNDRDOCAyOC4xOCA2Ljk2IDI2LjQ2IDYuNjQgMjUuNTZDNi40NiAyNS4xIDUuNjggMjMuNjggNSAyMy4zQzQuNDQgMjMgMy42NCAyMi4yNiA0Ljk4IDIyLjI0QzYuMjQgMjIuMjIgNy4xNCAyMy40IDcuNDQgMjMuODhDOC44OCAyNi4zIDExLjE4IDI1LjYyIDEyLjEgMjUuMkMxMi4yNCAyNC4xNiAxMi42NiAyMy40NiAxMy4xMiAyMy4wNkM5LjU2IDIyLjY2IDUuODQgMjEuMjggNS44NCAxNS4xNkM1Ljg0IDEzLjQyIDYuNDYgMTEuOTggNy40OCAxMC44NkM3LjMyIDEwLjQ2IDYuNzYgOC44MiA3LjY0IDYuNjJDNy42NCA2LjYyIDguOTggNi4yIDEyLjA0IDguMjZDMTMuMzIgNy45IDE0LjY4IDcuNzIgMTYuMDQgNy43MkMxNy40IDcuNzIgMTguNzYgNy45IDIwLjA0IDguMjZDMjMuMSA2LjE4IDI0LjQ0IDYuNjIgMjQuNDQgNi42MkMyNS4zMiA4LjgyIDI0Ljc2IDEwLjQ2IDI0LjYgMTAuODZDMjUuNjIgMTEuOTggMjYuMjQgMTMuNCAyNi4yNCAxNS4xNkMyNi4yNCAyMS4zIDIyLjUgMjIuNjYgMTguOTQgMjMuMDZDMTkuNTIgMjMuNTYgMjAuMDIgMjQuNTIgMjAuMDIgMjYuMDJDMjAuMDIgMjguMTYgMjAgMjkuODggMjAgMzAuNDJDMjAgMzAuODQgMjAuMyAzMS4zNCAyMS4xIDMxLjE4QzI3LjQyIDI5LjA2IDMyIDIzLjA2IDMyIDE2QzMyIDcuMTYgMjQuODQgMCAxNiAwVjBaIiBmaWxsPSIjMjQyOTJFIi8+Cjwvc3ZnPgo=)"></div></div></div><div class="title"><span class="title-label" dir="auto">SSH and GPG keys</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;SSH and GPG keys&quot;}" class="context-menu-button icon" tabindex="0"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.wikipedia.org/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="Wikipedia" title="Wikipedia" data-l10n-args="{&quot;title&quot;:&quot;Wikipedia&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="W"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/wikipedia-org@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">Wikipedia</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Wikipedia&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.youtube.com/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="YouTube" title="YouTube" data-l10n-args="{&quot;title&quot;:&quot;YouTube&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="Y"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/youtube-com@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">YouTube</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;YouTube&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="http://ndtv.com/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="NDTV" title="NDTV" data-l10n-args="{&quot;title&quot;:&quot;NDTV&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="N"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/ndtv@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">NDTV</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;NDTV&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.reddit.com/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="Reddit" title="Reddit" data-l10n-args="{&quot;title&quot;:&quot;Reddit&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="R"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/reddit-com@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">Reddit</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Reddit&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer add-button "><div class="top-site-inner"><a class="top-site-button" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="" data-l10n-id="newtab-topsites-add-shortcut-title" data-l10n-args="{&quot;title&quot;:&quot;&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper"><div class=""></div></div></div><div class="title"><span class="title-label" dir="auto" data-l10n-id="newtab-topsites-add-shortcut-label"><br/></span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div class="topsite-impression-observer"></div></div></li></ul></div><div class="edit-topsites-wrapper"></div></div></section></div></div></div></div><style data-styles="[[null]]"></style></div><section class="collapsible-section ds-layout" data-section-id="topstories"><div class="section-top-bar"><h2 class="section-title-container "><span class="section-title"><span data-l10n-id="newtab-section-header-stories"></span></span></h2></div><div><div class="discovery-stream ds-layout "><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div><div class="ds-card-grid     "><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.bbc.com/future/article/20251103-what-a-babys-first-poo-can-tell-you-about-their-future-health?utm_source=firefox-newtab-en-intl" title="What a baby’s first poo can tell you about their future health" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+  }" className="submit-report-btn"></moz-button></moz-button-group></form></dialog><div class="discovery-stream ds-layout ds-layout-topsites"><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div class="ds-top-sites"><section class="collapsible-section top-sites" data-section-id="topsites"><div class="section-top-bar"><h2 class="section-title-container " style="visibility:hidden"><span class="section-title"><span data-l10n-id="newtab-section-header-topsites"></span></span></h2></div><div><div class="top-sites-list-wrapper"><ul role="group" aria-label="Shortcuts" class="top-sites-list"><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://github.com/settings/keys" tabindex="0" draggable="true" data-is-sponsored-link="false" aria-label="SSH and GPG keys" title="SSH and GPG keys" data-l10n-args="{&quot;title&quot;:&quot;SSH and GPG keys&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="S"><div class="top-site-icon rich-icon" style="background-image:url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNiAwQzcuMTYgMCAwIDcuMTYgMCAxNkMwIDIzLjA4IDQuNTggMjkuMDYgMTAuOTQgMzEuMThDMTEuNzQgMzEuMzIgMTIuMDQgMzAuODQgMTIuMDQgMzAuNDJDMTIuMDQgMzAuMDQgMTIuMDIgMjguNzggMTIuMDIgMjcuNDRDOCAyOC4xOCA2Ljk2IDI2LjQ2IDYuNjQgMjUuNTZDNi40NiAyNS4xIDUuNjggMjMuNjggNSAyMy4zQzQuNDQgMjMgMy42NCAyMi4yNiA0Ljk4IDIyLjI0QzYuMjQgMjIuMjIgNy4xNCAyMy40IDcuNDQgMjMuODhDOC44OCAyNi4zIDExLjE4IDI1LjYyIDEyLjEgMjUuMkMxMi4yNCAyNC4xNiAxMi42NiAyMy40NiAxMy4xMiAyMy4wNkM5LjU2IDIyLjY2IDUuODQgMjEuMjggNS44NCAxNS4xNkM1Ljg0IDEzLjQyIDYuNDYgMTEuOTggNy40OCAxMC44NkM3LjMyIDEwLjQ2IDYuNzYgOC44MiA3LjY0IDYuNjJDNy42NCA2LjYyIDguOTggNi4yIDEyLjA0IDguMjZDMTMuMzIgNy45IDE0LjY4IDcuNzIgMTYuMDQgNy43MkMxNy40IDcuNzIgMTguNzYgNy45IDIwLjA0IDguMjZDMjMuMSA2LjE4IDI0LjQ0IDYuNjIgMjQuNDQgNi42MkMyNS4zMiA4LjgyIDI0Ljc2IDEwLjQ2IDI0LjYgMTAuODZDMjUuNjIgMTEuOTggMjYuMjQgMTMuNCAyNi4yNCAxNS4xNkMyNi4yNCAyMS4zIDIyLjUgMjIuNjYgMTguOTQgMjMuMDZDMTkuNTIgMjMuNTYgMjAuMDIgMjQuNTIgMjAuMDIgMjYuMDJDMjAuMDIgMjguMTYgMjAgMjkuODggMjAgMzAuNDJDMjAgMzAuODQgMjAuMyAzMS4zNCAyMS4xIDMxLjE4QzI3LjQyIDI5LjA2IDMyIDIzLjA2IDMyIDE2QzMyIDcuMTYgMjQuODQgMCAxNiAwVjBaIiBmaWxsPSIjMjQyOTJFIi8+Cjwvc3ZnPgo=)"></div></div></div><div class="title"><span class="title-label" dir="auto">SSH and GPG keys</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;SSH and GPG keys&quot;}" class="context-menu-button icon" tabindex="0"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://auth.openai.com/log-in-or-create-account" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="Log in or sign up - OpenAI" title="Log in or sign up - OpenAI" data-l10n-args="{&quot;title&quot;:&quot;Log in or sign up - OpenAI&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="L"><div class="top-site-icon rich-icon" style="background-image:url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8xNTIzXzI0MTQpIj4KPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIyNTYiIGZpbGw9IndoaXRlIi8+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMV8xNTIzXzI0MTQpIj4KPHBhdGggZD0iTTIxNS45MjMgMjA5LjQyOVYxNzcuMDE0QzIxNS45MjMgMTc0LjI4NCAyMTYuOTQ3IDE3Mi4yMzYgMjE5LjMzNCAxNzAuODcyTDI4NC41MDYgMTMzLjM0QzI5My4zNzggMTI4LjIyMyAzMDMuOTU1IDEyNS44MzUgMzE0Ljg3MiAxMjUuODM1QzM1NS44MTYgMTI1LjgzNSAzODEuNzUgMTU3LjU2OCAzODEuNzUgMTkxLjM0NkMzODEuNzUgMTkzLjczMyAzODEuNzUgMTk2LjQ2MyAzODEuNDA3IDE5OS4xOTNMMzEzLjg0OCAxNTkuNjEzQzMwOS43NTUgMTU3LjIyNSAzMDUuNjU4IDE1Ny4yMjUgMzAxLjU2NCAxNTkuNjEzTDIxNS45MjMgMjA5LjQyOVpNMzY4LjA5OSAzMzUuNjc1VjI1OC4yMkMzNjguMDk5IDI1My40NDIgMzY2LjA1MSAyNTAuMDMgMzYxLjk1OCAyNDcuNjQyTDI3Ni4zMTYgMTk3LjgyN0wzMDQuMjk0IDE4MS43ODlDMzA2LjY4MiAxODAuNDI2IDMwOC43MyAxODAuNDI2IDMxMS4xMTggMTgxLjc4OUwzNzYuMjg5IDIxOS4zMjFDMzk1LjA1NyAyMzAuMjQxIDQwNy42OCAyNTMuNDQyIDQwNy42OCAyNzUuOTZDNDA3LjY4IDMwMS44OTEgMzkyLjMyNyAzMjUuNzc2IDM2OC4wOTkgMzM1LjY3MlYzMzUuNjc1Wk0xOTUuNzkyIDI2Ny40MzRMMTY3LjgxMyAyNTEuMDU3QzE2NS40MjUgMjQ5LjY5NCAxNjQuNDAxIDI0Ny42NDYgMTY0LjQwMSAyNDQuOTE2VjE2OS44NTFDMTY0LjQwMSAxMzMuMzQzIDE5Mi4zOCAxMDUuNzA0IDIzMC4yNTQgMTA1LjcwNEMyNDQuNTg2IDEwNS43MDQgMjU3Ljg5MSAxMTAuNDgyIDI2OS4xNTMgMTE5LjAxMkwyMDEuOTM3IDE1Ny45MUMxOTcuODQzIDE2MC4yOTggMTk1Ljc5NSAxNjMuNzEgMTk1Ljc5NSAxNjguNDg4VjI2Ny40MzdMMTk1Ljc5MiAyNjcuNDM0Wk0yNTYuMDE1IDMwMi4yMzZMMjE1LjkyMyAyNzkuNzE4VjIzMS45NUwyNTYuMDE1IDIwOS40MzJMMjk2LjEwNCAyMzEuOTVWMjc5LjcxOEwyNTYuMDE1IDMwMi4yMzZaTTI4MS43NzYgNDA1Ljk2NEMyNjcuNDQ0IDQwNS45NjQgMjU0LjE0IDQwMS4xODYgMjQyLjg3NyAzOTIuNjU2TDMxMC4wOTQgMzUzLjc1OEMzMTQuMTg3IDM1MS4zNyAzMTYuMjM1IDM0Ny45NTggMzE2LjIzNSAzNDMuMThWMjQ0LjIzMUwzNDQuNTU3IDI2MC42MDhDMzQ2Ljk0NCAyNjEuOTcxIDM0Ny45NjggMjY0LjAxOSAzNDcuOTY4IDI2Ni43NDlWMzQxLjgxM0MzNDcuOTY4IDM3OC4zMjEgMzE5LjY0NyA0MDUuOTYxIDI4MS43NzYgNDA1Ljk2MVY0MDUuOTY0Wk0yMDAuOTA5IDMyOS44NzZMMTM1LjczOCAyOTIuMzQ0QzExNi45NyAyODEuNDI0IDEwNC4zNDcgMjU4LjIyMyAxMDQuMzQ3IDIzNS43MDVDMTA0LjM0NyAyMDkuNDMyIDEyMC4wNDIgMTg1Ljg4OSAxNDQuMjY3IDE3NS45OTNWMjUzLjc4N0MxNDQuMjY3IDI1OC41NjYgMTQ2LjMxNSAyNjEuOTc3IDE1MC40MDkgMjY0LjM2NUwyMzUuNzExIDMxMy44MzhMMjA3LjczMyAzMjkuODc2QzIwNS4zNDUgMzMxLjIzOSAyMDMuMjk3IDMzMS4yMzkgMjAwLjkwOSAzMjkuODc2Wk0xOTcuMTU4IDM4NS44MzNDMTU4LjYwMiAzODUuODMzIDEzMC4yODEgMzU2LjgzIDEzMC4yODEgMzIxLjAwNEMxMzAuMjgxIDMxOC4yNzQgMTMwLjYyMyAzMTUuNTQ0IDEzMC45NjMgMzEyLjgxNEwxOTguMTc5IDM1MS43MTNDMjAyLjI3MyAzNTQuMSAyMDYuMzY5IDM1NC4xIDIxMC40NjMgMzUxLjcxM0wyOTYuMTA0IDMwMi4yNFYzMzQuNjU0QzI5Ni4xMDQgMzM3LjM4NCAyOTUuMDggMzM5LjQzMiAyOTIuNjkzIDM0MC43OTZMMjI3LjUyMSAzNzguMzI4QzIxOC42NDkgMzgzLjQ0NSAyMDguMDcyIDM4NS44MzMgMTk3LjE1NSAzODUuODMzSDE5Ny4xNThaTTI4MS43NzYgNDI2LjQzNEMzMjMuMDYyIDQyNi40MzQgMzU3LjUyMiAzOTcuMDkyIDM2NS4zNzMgMzU4LjE5NEM0MDMuNTg2IDM0OC4yOTggNDI4LjE1MyAzMTIuNDcxIDQyOC4xNTMgMjc1Ljk2M0M0MjguMTUzIDI1Mi4wNzggNDE3LjkxOCAyMjguODc4IDM5OS40OTMgMjEyLjE1OUM0MDEuMTk5IDIwNC45OTMgNDAyLjIyMyAxOTcuODI3IDQwMi4yMjMgMTkwLjY2NEM0MDIuMjIzIDE0MS44NzMgMzYyLjY0MyAxMDUuMzYyIDMxNi45MiAxMDUuMzYyQzMwNy43MDkgMTA1LjM2MiAyOTguODM4IDEwNi43MjUgMjg5Ljk2NiAxMDkuNzk3QzI3NC42MSA5NC43ODM5IDI1My40NTUgODUuMjMwNSAyMzAuMjU0IDg1LjIzMDVDMTg4Ljk2OCA4NS4yMzA1IDE1NC41MDkgMTE0LjU3MiAxNDYuNjU4IDE1My40NzFDMTA4LjQ0NCAxNjMuMzY3IDgzLjg3NyAxOTkuMTkzIDgzLjg3NyAyMzUuNzAxQzgzLjg3NyAyNTkuNTg3IDk0LjExMjEgMjgyLjc4NyAxMTIuNTM3IDI5OS41MDZDMTEwLjgzMSAzMDYuNjcyIDEwOS44MDcgMzEzLjgzOCAxMDkuODA3IDMyMS4wMDFDMTA5LjgwNyAzNjkuNzkyIDE0OS4zODggNDA2LjMwMyAxOTUuMTEgNDA2LjMwM0MyMDQuMzIxIDQwNi4zMDMgMjEzLjE5MyA0MDQuOTQgMjIyLjA2NCA0MDEuODY3QzIzNy40MTcgNDE2Ljg4MSAyNTguNTcyIDQyNi40MzQgMjgxLjc3NiA0MjYuNDM0WiIgZmlsbD0iYmxhY2siLz4KPC9nPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE1MjNfMjQxNCI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMjU2IiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8Y2xpcFBhdGggaWQ9ImNsaXAxXzE1MjNfMjQxNCI+CjxyZWN0IHdpZHRoPSIzNDQuMjc2IiBoZWlnaHQ9IjM0MS4yMDQiIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4My44NzcgODUuMjMwNSkiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K)"></div></div></div><div class="title"><span class="title-label" dir="auto">Log in or sign up - OpenAI</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Log in or sign up - OpenAI&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://chatgpt.com/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="ChatGPT" title="ChatGPT" data-l10n-args="{&quot;title&quot;:&quot;ChatGPT&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="C"><div class="top-site-icon rich-icon" style="background-image:url(data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMTgwIgogIGhlaWdodD0iMTgwIgogIHZpZXdCb3g9IjAgMCAxODAgMTgwIgogIGZpbGw9Im5vbmUiCj4KICA8c3R5bGU+CiAgICA6cm9vdCB7CiAgICAgIGZpbGw6ICMwMDA7CiAgICB9CiAgICBAbWVkaWEgKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKSB7CiAgICAgIDpyb290IHsKICAgICAgICBmaWxsOiAjZmZmOwogICAgICB9CiAgICB9CiAgPC9zdHlsZT4KICA8cGF0aAogICAgZD0iTTEwMS4yMjggMTY0LjI0N0M5Ni4yNzc2IDE2NC4yNDcgOTEuNTc1MSAxNjMuMzA3IDg3LjEyMDEgMTYxLjQyNkM4Mi42NjUxIDE1OS41NDUgNzguNzA1MSAxNTYuOTIxIDc1LjI0MDEgMTUzLjU1NUM3MS40NzgxIDE1NC44NDIgNjcuNTY3NiAxNTUuNDg2IDYzLjUwODYgMTU1LjQ4NkM1Ni44NzU2IDE1NS40ODYgNTAuNzM3NiAxNTMuODUyIDQ1LjA5NDYgMTUwLjU4NUMzOS40NTE2IDE0Ny4zMTggMzQuODk3NiAxNDIuODYzIDMxLjQzMjYgMTM3LjIyQzI4LjA2NjYgMTMxLjU3NyAyNi4zODM2IDEyNS4yOTEgMjYuMzgzNiAxMTguMzYxQzI2LjM4MzYgMTE1LjQ5IDI2Ljc3OTYgMTEyLjM3MSAyNy41NzE2IDEwOS4wMDVDMjMuNjExNiAxMDUuMzQyIDIwLjU0MjYgMTAxLjEzNSAxOC4zNjQ2IDk2LjM4MjhDMTYuMTg2NiA5MS41MzE4IDE1LjA5NzYgODYuNDgyOCAxNS4wOTc2IDgxLjIzNThDMTUuMDk3NiA3NS44ODk4IDE2LjIzNjEgNzAuNzQxOCAxOC41MTMxIDY1Ljc5MThDMjAuNzkwMSA2MC44NDE4IDIzLjk1ODEgNTYuNTg0OCAyOC4wMTcxIDUzLjAyMDhDMzIuMTc1MSA0OS4zNTc4IDM2Ljk3NjYgNDYuODMzMyA0Mi40MjE2IDQ1LjQ0NzNDNDMuNTEwNiAzOS44MDQzIDQ1Ljc4NzYgMzQuNzU1MyA0OS4yNTI2IDMwLjMwMDNDNTIuODE2NiAyNS43NDYzIDU3LjE3MjYgMjIuMTgyMyA2Mi4zMjA2IDE5LjYwODNDNjcuNDY4NiAxNy4wMzQzIDcyLjk2MzEgMTUuNzQ3MyA3OC44MDQxIDE1Ljc0NzNDODMuNzU0MSAxNS43NDczIDg4LjQ1NjYgMTYuNjg3OCA5Mi45MTE2IDE4LjU2ODhDOTcuMzY2NiAyMC40NDk4IDEwMS4zMjcgMjMuMDczMyAxMDQuNzkyIDI2LjQzOTNDMTA4LjU1NCAyNS4xNTIzIDExMi40NjQgMjQuNTA4OCAxMTYuNTIzIDI0LjUwODhDMTIzLjE1NiAyNC41MDg4IDEyOS4yOTQgMjYuMTQyMyAxMzQuOTM3IDI5LjQwOTNDMTQwLjU4IDMyLjY3NjMgMTQ1LjA4NSAzNy4xMzEzIDE0OC40NTEgNDIuNzc0M0MxNTEuOTE2IDQ4LjQxNzMgMTUzLjY0OCA1NC43MDM4IDE1My42NDggNjEuNjMzOEMxNTMuNjQ4IDY0LjUwNDggMTUzLjI1MiA2Ny42MjMzIDE1Mi40NiA3MC45ODkzQzE1Ni40MiA3NC42NTIzIDE1OS40ODkgNzguOTA5MyAxNjEuNjY3IDgzLjc2MDNDMTYzLjg0NSA4OC41MTIzIDE2NC45MzQgOTMuNTExOCAxNjQuOTM0IDk4Ljc1ODhDMTY0LjkzNCAxMDQuMTA1IDE2My43OTYgMTA5LjI1MyAxNjEuNTE5IDExNC4yMDNDMTU5LjI0MiAxMTkuMTUzIDE1Ni4wMjQgMTIzLjQ1OSAxNTEuODY2IDEyNy4xMjJDMTQ3LjgwNyAxMzAuNjg2IDE0My4wNTUgMTMzLjE2MSAxMzcuNjEgMTM0LjU0N0MxMzYuNTIxIDE0MC4xOSAxMzQuMTk1IDE0NS4yMzkgMTMwLjYzMSAxNDkuNjk0QzEyNy4xNjYgMTU0LjI0OCAxMjIuODU5IDE1Ny44MTIgMTE3LjcxMSAxNjAuMzg2QzExMi41NjMgMTYyLjk2IDEwNy4wNjkgMTY0LjI0NyAxMDEuMjI4IDE2NC4yNDdaTTY0LjU0ODEgMTQ1LjY4NUM2OS40OTgxIDE0NS42ODUgNzMuODA0NiAxNDQuNjQ1IDc3LjQ2NzYgMTQyLjU2NkwxMDUuMzg2IDEyNi41MjhDMTA2LjM3NiAxMjUuODM1IDEwNi44NzEgMTI0Ljg5NSAxMDYuODcxIDEyMy43MDdWMTEwLjkzNkw3MC45MzM2IDEzMS41NzdDNjguNzU1NiAxMzIuODY0IDY2LjU3NzYgMTMyLjg2NCA2NC4zOTk2IDEzMS41NzdMMzYuMzMzMSAxMTUuMzkxQzM2LjMzMzEgMTE1LjY4OCAzNi4yODM2IDExNi4wMzQgMzYuMTg0NiAxMTYuNDNDMzYuMTg0NiAxMTYuODI2IDM2LjE4NDYgMTE3LjQyIDM2LjE4NDYgMTE4LjIxMkMzNi4xODQ2IDEyMy4yNjEgMzcuMzcyNiAxMjcuOTE0IDM5Ljc0ODYgMTMyLjE3MUM0Mi4yMjM2IDEzNi4zMjkgNDUuNjM5MSAxMzkuNTk2IDQ5Ljk5NTEgMTQxLjk3MkM1NC4zNTExIDE0NC40NDcgNTkuMjAyMSAxNDUuNjg1IDY0LjU0ODEgMTQ1LjY4NVpNNjYuMDMzMSAxMjEuNDc5QzY2LjYyNzEgMTIxLjc3NiA2Ny4xNzE2IDEyMS45MjUgNjcuNjY2NiAxMjEuOTI1QzY4LjE2MTYgMTIxLjkyNSA2OC42NTY2IDEyMS43NzYgNjkuMTUxNiAxMjEuNDc5TDgwLjI4OTEgMTE1LjA5NEw0NC41MDA2IDk0LjMwMzhDNDIuMzIyNiA5My4wMTY4IDQxLjIzMzYgOTEuMDg2MyA0MS4yMzM2IDg4LjUxMjNWNTYuMjg3OEMzNi4yODM2IDU4LjQ2NTggMzIuMzIzNiA2MS44MzE4IDI5LjM1MzYgNjYuMzg1OEMyNi4zODM2IDcwLjg0MDggMjQuODk4NiA3NS43OTA4IDI0Ljg5ODYgODEuMjM1OEMyNC44OTg2IDg2LjA4NjggMjYuMTM2MSA5MC43Mzk4IDI4LjYxMTEgOTUuMTk0OEMzMS4wODYxIDk5LjY0OTggMzQuMzAzNiAxMDMuMDE2IDM4LjI2MzYgMTA1LjI5M0w2Ni4wMzMxIDEyMS40NzlaTTEwMS4yMjggMTU0LjQ0NkMxMDYuNDc1IDE1NC40NDYgMTExLjIyNyAxNTMuMjU4IDExNS40ODQgMTUwLjg4MkMxMTkuNzQxIDE0OC41MDYgMTIzLjEwNyAxNDUuMjM5IDEyNS41ODIgMTQxLjA4MUMxMjguMDU3IDEzNi45MjMgMTI5LjI5NCAxMzIuMjcgMTI5LjI5NCAxMjcuMTIyVjk1LjA0NjNDMTI5LjI5NCA5My44NTgzIDEyOC43OTkgOTIuOTY3MyAxMjcuODA5IDkyLjM3MzNMMTE2LjUyMyA4NS44MzkzVjEyNy4yNzFDMTE2LjUyMyAxMjkuODQ1IDExNS40MzQgMTMxLjc3NSAxMTMuMjU2IDEzMy4wNjJMODUuMTg5NiAxNDkuMjQ5QzkwLjA0MDYgMTUyLjcxNCA5NS4zODY2IDE1NC40NDYgMTAxLjIyOCAxNTQuNDQ2Wk0xMDYuODcxIDEwMC4wOTVWNzkuODk5M0w5MC4wOSA3MC4zOTUzTDczLjE2MTEgNzkuODk5M1YxMDAuMDk1TDkwLjA5IDEwOS41OTlMMTA2Ljg3MSAxMDAuMDk1Wk02My41MDg2IDUyLjcyMzhDNjMuNTA4NiA1MC4xNDk4IDY0LjU5NzYgNDguMjE5MyA2Ni43NzU2IDQ2LjkzMjNMOTQuODQyMSAzMC43NDU4Qzg5Ljk5MTEgMjcuMjgwOCA4NC42NDUxIDI1LjU0ODMgNzguODA0MSAyNS41NDgzQzczLjU1NzEgMjUuNTQ4MyA2OC44MDUxIDI2LjczNjMgNjQuNTQ4MSAyOS4xMTIzQzYwLjI5MTEgMzEuNDg4MyA1Ni45MjUxIDM0Ljc1NTMgNTQuNDUwMSAzOC45MTMzQzUyLjA3NDEgNDMuMDcxMyA1MC44ODYxIDQ3LjcyNDMgNTAuODg2MSA1Mi44NzIzVjg0Ljc5OThDNTAuODg2MSA4NS45ODc4IDUxLjM4MTEgODYuOTI4MyA1Mi4zNzExIDg3LjYyMTNMNjMuNTA4NiA5NC4xNTUzVjUyLjcyMzhaTTEzOC45NDcgMTIzLjcwN0MxNDMuODk3IDEyMS41MjkgMTQ3LjgwNyAxMTguMTYzIDE1MC42NzggMTEzLjYwOUMxNTMuNjQ4IDEwOS4wNTUgMTU1LjEzMyAxMDQuMTA1IDE1NS4xMzMgOTguNzU4OEMxNTUuMTMzIDkzLjkwNzggMTUzLjg5NiA4OS4yNTQ4IDE1MS40MjEgODQuNzk5OEMxNDguOTQ2IDgwLjM0NDggMTQ1LjcyOCA3Ni45Nzg4IDE0MS43NjggNzQuNzAxOEwxMTMuOTk5IDU4LjY2MzhDMTEzLjQwNSA1OC4yNjc4IDExMi44NiA1OC4xMTkzIDExMi4zNjUgNTguMjE4M0MxMTEuODcgNTguMjE4MyAxMTEuMzc1IDU4LjM2NjggMTEwLjg4IDU4LjY2MzhMOTkuNzQyNiA2NC45MDA4TDEzNS42OCA4NS44MzkzQzEzNi43NjkgODYuNDMzMyAxMzcuNTYxIDg3LjIyNTMgMTM4LjA1NiA4OC4yMTUzQzEzOC42NSA4OS4xMDYzIDEzOC45NDcgOTAuMTk1MyAxMzguOTQ3IDkxLjQ4MjNWMTIzLjcwN1pNMTA5LjA5OCA0OC4yNjg4QzExMS4yNzYgNDYuODgyOCAxMTMuNDU0IDQ2Ljg4MjggMTE1LjYzMiA0OC4yNjg4TDE0My44NDcgNjQuNzUyM0MxNDMuODQ3IDY0LjA1OTMgMTQzLjg0NyA2My4xNjgzIDE0My44NDcgNjIuMDc5M0MxNDMuODQ3IDU3LjMyNzMgMTQyLjY1OSA1Mi44MjI4IDE0MC4yODMgNDguNTY1OEMxMzguMDA2IDQ0LjIwOTggMTM0LjY5IDQwLjc0NDggMTMwLjMzNCAzOC4xNzA4QzEyNi4wNzcgMzUuNTk2OCAxMjEuMTI3IDM0LjMwOTggMTE1LjQ4NCAzNC4zMDk4QzExMC41MzQgMzQuMzA5OCAxMDYuMjI3IDM1LjM0OTMgMTAyLjU2NCAzNy40MjgzTDc0LjY0NjEgNTMuNDY2M0M3My42NTYxIDU0LjE1OTMgNzMuMTYxMSA1NS4wOTk4IDczLjE2MTEgNTYuMjg3OFY2OS4wNTg4TDEwOS4wOTggNDguMjY4OFoiCiAgLz4KPC9zdmc+Cg==)"></div></div></div><div class="title"><span class="title-label" dir="auto">ChatGPT</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;ChatGPT&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.wikipedia.org/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="Wikipedia" title="Wikipedia" data-l10n-args="{&quot;title&quot;:&quot;Wikipedia&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="W"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/wikipedia-org@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">Wikipedia</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Wikipedia&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="https://www.youtube.com/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="YouTube" title="YouTube" data-l10n-args="{&quot;title&quot;:&quot;YouTube&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="Y"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/youtube-com@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">YouTube</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;YouTube&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer"><div class="top-site-inner"><a class="top-site-button" href="http://ndtv.com/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="NDTV" title="NDTV" data-l10n-args="{&quot;title&quot;:&quot;NDTV&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="N"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/ndtv@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">NDTV</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;NDTV&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer hide-for-narrow"><div class="top-site-inner"><a class="top-site-button" href="https://www.reddit.com/" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="Reddit" title="Reddit" data-l10n-args="{&quot;title&quot;:&quot;Reddit&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper" data-fallback="R"><div class="top-site-icon rich-icon" style="background-image:url(chrome://activity-stream/content/data/content/tippytop/images/reddit-com@2x.png)"></div></div></div><div class="title"><span class="title-label" dir="auto">Reddit</span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Reddit&quot;}" class="context-menu-button icon" tabindex="-1"></button></div><div class="topsite-impression-observer"></div></div></li><li class="top-site-outer add-button hide-for-narrow"><div class="top-site-inner"><a class="top-site-button" tabindex="-1" draggable="true" data-is-sponsored-link="false" aria-label="" data-l10n-id="newtab-topsites-add-shortcut-title" data-l10n-args="{&quot;title&quot;:&quot;&quot;}"><div class="tile" aria-hidden="true"><div class="icon-wrapper"><div class=""></div></div></div><div class="title"><span class="title-label" dir="auto" data-l10n-id="newtab-topsites-add-shortcut-label"><br/></span><span class="sponsored-label" data-l10n-id="newtab-topsite-sponsored"></span></div></a><div class="topsite-impression-observer"></div></div></li></ul></div><div class="edit-topsites-wrapper"></div></div></section></div></div></div></div><style data-styles="[[null]]"></style></div><section class="collapsible-section ds-layout" data-section-id="topstories"><div class="section-top-bar"><h2 class="section-title-container "><span class="section-title"><span data-l10n-id="newtab-section-header-stories"></span></span></h2></div><div><div class="discovery-stream ds-layout "><div class="ds-column ds-column-12"><div class="ds-column-grid"><div><div><div class="ds-card-grid     "><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.bbc.com/future/article/20251103-what-a-babys-first-poo-can-tell-you-about-their-future-health?utm_source=firefox-newtab-en-intl" title="What a baby’s first poo can tell you about their future health" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
@@ -121,15 +121,7 @@
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;How Mohsin Naqvi Plans to Avoid Confrontation With BCCI at ICC Meeting Over Asia Cup Trophy&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.inc.com/bruce-crumley/most-gen-z-employees-see-traditional-career-paths-coming-to-an-end/91255920?utm_source=firefox-newtab-en-intl" title="Most Gen-Z Employees See Traditional Career Paths Coming to an End" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Most Gen-Z Employees See Traditional Career Paths Coming to an End</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Inc. Magazine</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Most Gen-Z Employees See Traditional Career Paths Coming to an End&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.sciencealert.com/one-simple-japanese-eating-habit-is-linked-to-lower-weight-gain?utm_source=firefox-newtab-en-intl" title="One Simple Japanese Eating Habit Is Linked to Lower Weight Gain" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;How Mohsin Naqvi Plans to Avoid Confrontation With BCCI at ICC Meeting Over Asia Cup Trophy&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.sciencealert.com/one-simple-japanese-eating-habit-is-linked-to-lower-weight-gain?utm_source=firefox-newtab-en-intl" title="One Simple Japanese Eating Habit Is Linked to Lower Weight Gain" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
@@ -145,31 +137,7 @@
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Maldives Bans Smoking for All Young People Including Tourists. Here’s What Travellers Need to Know&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://swarajyamag.com/world/the-instagram-politician-zohran-mamdanis-rise-and-what-it-reveals-about-american-politics?utm_source=firefox-newtab-en-intl" title="The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Swarajya Magazine</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.vice.com/en/article/this-is-the-average-number-of-close-friends-and-its-kind-of-depressing/?utm_source=firefox-newtab-en-intl" title="This Is the Average Number of Close Friends—and It’s Kind of Depressing" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">This Is the Average Number of Close Friends—and It’s Kind of Depressing</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">VICE</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;This Is the Average Number of Close Friends—and It’s Kind of Depressing&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.mindingthecampus.org/2025/11/03/helicopter-parenting-wont-get-your-child-into-harvard/?utm_source=firefox-newtab-en-intl" title="Helicopter Parenting Won’t Get Your Child Into Harvard" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Helicopter Parenting Won’t Get Your Child Into Harvard</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Mind the Campus</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Helicopter Parenting Won’t Get Your Child Into Harvard&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://timesofindia.indiatimes.com/business/india-business/indiachina-trade-ties-chinese-goods-set-to-re-enter-indian-markets-why-government-is-allowing-it/articleshow/125073826.cms?utm_source=firefox-newtab-en-intl" title="India–China Trade Ties: Chinese Goods Set to Re-Enter Indian Markets — Why Government Is Allowing It?" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Maldives Bans Smoking for All Young People Including Tourists. Here’s What Travellers Need to Know&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://timesofindia.indiatimes.com/business/india-business/indiachina-trade-ties-chinese-goods-set-to-re-enter-indian-markets-why-government-is-allowing-it/articleshow/125073826.cms?utm_source=firefox-newtab-en-intl" title="India–China Trade Ties: Chinese Goods Set to Re-Enter Indian Markets — Why Government Is Allowing It?" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
@@ -177,63 +145,23 @@
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;India–China Trade Ties: Chinese Goods Set to Re-Enter Indian Markets — Why Government Is Allowing It?&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.theatlantic.com/technology/2025/11/common-crawl-ai-training-data/684567/?utm_source=firefox-newtab-en-intl" title="The Company Quietly Funneling Paywalled Articles to AI Developers" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;India–China Trade Ties: Chinese Goods Set to Re-Enter Indian Markets — Why Government Is Allowing It?&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.inc.com/bruce-crumley/most-gen-z-employees-see-traditional-career-paths-coming-to-an-end/91255920?utm_source=firefox-newtab-en-intl" title="Most Gen-Z Employees See Traditional Career Paths Coming to an End" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Company Quietly Funneling Paywalled Articles to AI Developers</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">The Atlantic</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Most Gen-Z Employees See Traditional Career Paths Coming to an End</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Inc. Magazine</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Company Quietly Funneling Paywalled Articles to AI Developers&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.indiatoday.in/business/personal-finance/story/is-your-money-in-good-shape-5-financial-vitals-to-check-every-year-2813233-2025-11-04?utm_source=firefox-newtab-en-intl" title="Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Most Gen-Z Employees See Traditional Career Paths Coming to an End&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.mindingthecampus.org/2025/11/03/helicopter-parenting-wont-get-your-child-into-harvard/?utm_source=firefox-newtab-en-intl" title="Helicopter Parenting Won’t Get Your Child Into Harvard" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">India Today</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Helicopter Parenting Won’t Get Your Child Into Harvard</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Mind the Campus</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://cooking.nytimes.com/recipes/761873129-mushroom-juk?utm_source=firefox-newtab-en-intl" title="Mushroom Juk" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Mushroom Juk</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">The New York Times</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Mushroom Juk&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.cnbc.com/2025/11/04/white-collar-layoffs-ai-cost-cutting-tariffs.html?utm_source=firefox-newtab-en-intl" title="AI-washing and the massive layoffs hitting the economy" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">AI-washing and the massive layoffs hitting the economy</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">CNBC</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;AI-washing and the massive layoffs hitting the economy&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.telegraphindia.com/my-kolkata/food/from-kabiraji-to-fish-fingers-bengali-foods-that-fall-flat-without-kasundi/cid/2131231?utm_source=firefox-newtab-en-intl" title="Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Telegraph India</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.thehindu.com/news/national/karnataka/bengaluru-among-3-indian-of-33-worldwide-to-reimagine-urban-spaces-for-a-hotter-future/article70240941.ece?utm_source=firefox-newtab-en-intl" title="Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">The Hindu</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.cnn.com/2025/11/04/health/fitness-vs-dieting-weight-longevity-wellness?utm_source=firefox-newtab-en-intl" title="Ditch the scale and focus on fitness, experts say" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Ditch the scale and focus on fitness, experts say</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">CNN</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Ditch the scale and focus on fitness, experts say&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.indiatoday.in/business/personal-finance/story/luxury-in-2026-why-financial-peace-is-the-ultimate-status-symbol-explains-ca-2812804-2025-11-03?utm_source=firefox-newtab-en-intl" title="Luxury in 2026: Why Financial Peace Is the Ultimate Status Symbol, Explains CA" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Helicopter Parenting Won’t Get Your Child Into Harvard&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.indiatoday.in/business/personal-finance/story/luxury-in-2026-why-financial-peace-is-the-ultimate-status-symbol-explains-ca-2812804-2025-11-03?utm_source=firefox-newtab-en-intl" title="Luxury in 2026: Why Financial Peace Is the Ultimate Status Symbol, Explains CA" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
@@ -241,55 +169,15 @@
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Luxury in 2026: Why Financial Peace Is the Ultimate Status Symbol, Explains CA&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://scroll.in/article/1088264/barely-one-fifth-of-bihar-voters-are-foreigners-most-of-them-nepali-women-married-to-indian-men?utm_source=firefox-newtab-en-intl" title="Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Luxury in 2026: Why Financial Peace Is the Ultimate Status Symbol, Explains CA&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://swarajyamag.com/world/the-instagram-politician-zohran-mamdanis-rise-and-what-it-reveals-about-american-politics?utm_source=firefox-newtab-en-intl" title="The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Scroll</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Swarajya Magazine</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.architecturaldigest.in/story/7-built-in-bathtub-designs-to-inspire-your-dream-bathroom-renovation/?utm_source=firefox-newtab-en-intl" title="7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">AD India</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.inc.com/bill-murphy-jr/mit-neuroscience-says-this-is-what-happens-to-your-brain-without-enough-sleep/91260609?utm_source=firefox-newtab-en-intl" title="MIT Neuroscience Says This Is What Happens to Your Brain Without Enough Sleep" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">MIT Neuroscience Says This Is What Happens to Your Brain Without Enough Sleep</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Inc. Magazine</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;MIT Neuroscience Says This Is What Happens to Your Brain Without Enough Sleep&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.psychologytoday.com/us/blog/from-functioning-to-flourishing/202511/how-self-compassion-protects-against-quiet-cracking?utm_source=firefox-newtab-en-intl" title="How Self-Compassion Protects Against Quiet Cracking " class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">How Self-Compassion Protects Against Quiet Cracking </h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Psychology Today</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;How Self-Compassion Protects Against Quiet Cracking &quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.fastcompany.com/91428118/three-invisible-problems-draining-your-teams-performacne?utm_source=firefox-newtab-en-intl" title="Three Invisible Problems Draining Your Team’s Performance" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Three Invisible Problems Draining Your Team’s Performance</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Fast Company</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Three Invisible Problems Draining Your Team’s Performance&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.architecturaldigest.in/story/colour-combination-ideas-that-ad100-designers-swear-by-for-home-interiors/?utm_source=firefox-newtab-en-intl" title="7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
-       img 
-      
-      
-     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">AD India</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
-    [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://indianexpress.com/article/education/qs-asia-rankings-2026-indias-top-iits-slip-as-universities-from-china-singapore-surge-ahead-10345225/?utm_source=firefox-newtab-en-intl" title="India’s Top IITs Slip As Universities From China, Singapore Surge Ahead: QS Asia Rankings 2026" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://indianexpress.com/article/education/qs-asia-rankings-2026-indias-top-iits-slip-as-universities-from-china-singapore-surge-ahead-10345225/?utm_source=firefox-newtab-en-intl" title="India’s Top IITs Slip As Universities From China, Singapore Surge Ahead: QS Asia Rankings 2026" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
        img 
       
       
@@ -297,7 +185,119 @@
     [native code]
 }" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
     [native code]
-}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;India’s Top IITs Slip As Universities From China, Singapore Surge Ahead: QS Asia Rankings 2026&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article></div></div></div><div><div class="ds-navigation ds-navigation-left-align "><ul></ul><a href="https://www.mozilla.org/privacy/firefox/#recommend-relevant-content" class="ds-navigation-privacy" data-is-sponsored-link="false"><span data-l10n-id="newtab-section-menu-privacy-notice"></span></a></div></div></div></div><style data-styles="[[null,{&quot;.ds-navigation&quot;:&quot;margin-block-start: -10px;&quot;}]]"></style></div></div></section><div class="discovery-stream ds-layout "><div class="ds-column ds-column-12"><div class="ds-column-grid"><div></div></div></div><style data-styles="[[null]]"></style></div></div></main><aside></aside></div></div>
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;India’s Top IITs Slip As Universities From China, Singapore Surge Ahead: QS Asia Rankings 2026&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.architecturaldigest.in/story/7-built-in-bathtub-designs-to-inspire-your-dream-bathroom-renovation/?utm_source=firefox-newtab-en-intl" title="7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">AD India</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.theatlantic.com/technology/2025/11/common-crawl-ai-training-data/684567/?utm_source=firefox-newtab-en-intl" title="The Company Quietly Funneling Paywalled Articles to AI Developers" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Company Quietly Funneling Paywalled Articles to AI Developers</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">The Atlantic</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Company Quietly Funneling Paywalled Articles to AI Developers&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.vice.com/en/article/this-is-the-average-number-of-close-friends-and-its-kind-of-depressing/?utm_source=firefox-newtab-en-intl" title="This Is the Average Number of Close Friends—and It’s Kind of Depressing" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">This Is the Average Number of Close Friends—and It’s Kind of Depressing</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">VICE</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;This Is the Average Number of Close Friends—and It’s Kind of Depressing&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://cooking.nytimes.com/recipes/761873129-mushroom-juk?utm_source=firefox-newtab-en-intl" title="Mushroom Juk" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Mushroom Juk</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">The New York Times</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Mushroom Juk&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.wired.com/story/bizarre-disappearing-captcha/?utm_source=firefox-newtab-en-intl" title="The Curious Case of the Bizarre, Disappearing Captcha" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Curious Case of the Bizarre, Disappearing Captcha</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">WIRED</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Curious Case of the Bizarre, Disappearing Captcha&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.cnn.com/2025/11/04/health/fitness-vs-dieting-weight-longevity-wellness?utm_source=firefox-newtab-en-intl" title="Ditch the scale and focus on fitness, experts say" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Ditch the scale and focus on fitness, experts say</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">CNN</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Ditch the scale and focus on fitness, experts say&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.thehindu.com/news/national/karnataka/bengaluru-among-3-indian-of-33-worldwide-to-reimagine-urban-spaces-for-a-hotter-future/article70240941.ece?utm_source=firefox-newtab-en-intl" title="Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">The Hindu</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.telegraphindia.com/my-kolkata/food/from-kabiraji-to-fish-fingers-bengali-foods-that-fall-flat-without-kasundi/cid/2131231?utm_source=firefox-newtab-en-intl" title="Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Telegraph India</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.inc.com/bill-murphy-jr/mit-neuroscience-says-this-is-what-happens-to-your-brain-without-enough-sleep/91260609?utm_source=firefox-newtab-en-intl" title="MIT Neuroscience Says This Is What Happens to Your Brain Without Enough Sleep" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">MIT Neuroscience Says This Is What Happens to Your Brain Without Enough Sleep</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Inc. Magazine</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;MIT Neuroscience Says This Is What Happens to Your Brain Without Enough Sleep&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.cnbc.com/2025/11/04/white-collar-layoffs-ai-cost-cutting-tariffs.html?utm_source=firefox-newtab-en-intl" title="AI-washing and the massive layoffs hitting the economy" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">AI-washing and the massive layoffs hitting the economy</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">CNBC</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;AI-washing and the massive layoffs hitting the economy&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://scroll.in/article/1088264/barely-one-fifth-of-bihar-voters-are-foreigners-most-of-them-nepali-women-married-to-indian-men?utm_source=firefox-newtab-en-intl" title="Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">Scroll</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.architecturaldigest.in/story/colour-combination-ideas-that-ad100-designers-swear-by-for-home-interiors/?utm_source=firefox-newtab-en-intl" title="7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">AD India</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.theatlantic.com/books/2025/11/shakespeare-marlowe-and-myth-literary-genius/684797/?utm_source=firefox-newtab-en-intl" title="The Stubborn Myth of the Literary Genius" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">The Stubborn Myth of the Literary Genius</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">The Atlantic</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;The Stubborn Myth of the Literary Genius&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article><article class="ds-card   sections-card-ui    ds-card-title-lines-3 ds-card-desc-lines-3    refined-cards"><a href="https://www.indiatoday.in/business/personal-finance/story/is-your-money-in-good-shape-5-financial-vitals-to-check-every-year-2813233-2025-11-04?utm_source=firefox-newtab-en-intl" title="Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year" class="ds-card-link" data-is-sponsored-link="false"><div class="img-wrapper"><picture class="ds-image
+       img 
+      
+      
+     loaded"><div class="broken-image"></div></picture></div><div class="impression-observer"></div><div class="meta"><div class="info-wrap"><h3 class="title clamp">Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year</h3></div><div class="sections-card-footer"><div class="source-wrapper"><p class="source clamp">India Today</p></div><div class="card-stp-thumbs-buttons-wrapper"><div class="card-stp-thumbs-buttons"><moz-button iconsrc="chrome://global/skin/icons/thumbs-up-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-up refined-layout null" data-l10n-id="newtab-pocket-thumbs-up-tooltip" type="icon ghost"></moz-button><moz-button iconsrc="chrome://global/skin/icons/thumbs-down-20.svg" onClick="function() {
+    [native code]
+}" className="card-stp-thumbs-button icon icon-thumbs-down null" data-l10n-id="newtab-pocket-thumbs-down-tooltip" type="icon ghost"></moz-button></div></div></div></div></a><div class="card-stp-button-hover-background"><div class="card-stp-button-position-wrapper"><div class="context-menu-position-container"><button aria-haspopup="true" data-l10n-id="newtab-menu-content-tooltip" data-l10n-args="{&quot;title&quot;:&quot;Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year&quot;}" class="context-menu-button icon" tabindex="0"></button></div></div></div></article></div></div></div><div><div class="ds-navigation ds-navigation-left-align "><ul></ul><a href="https://www.mozilla.org/privacy/firefox/#recommend-relevant-content" class="ds-navigation-privacy" data-is-sponsored-link="false"><span data-l10n-id="newtab-section-menu-privacy-notice"></span></a></div></div></div></div><style data-styles="[[null,{&quot;.ds-navigation&quot;:&quot;margin-block-start: -10px;&quot;}]]"></style></div></div></section><div class="discovery-stream ds-layout "><div class="ds-column ds-column-12"><div class="ds-column-grid"><div></div></div></div><style data-styles="[[null]]"></style></div></div></main><aside></aside></div></div>
     </div>
     <div id="footer-asrouter-container" role="presentation"></div>
     <script src="about:home?jscache"></script>
@@ -335,6 +335,44 @@ window.__STARTUP_STATE__ = {
 				"smallFaviconRef": "",
 				"smallFaviconSize": 65535,
 				"hostname": "github",
+				"typedBonus": true
+			},
+			{
+				"bookmarkGuid": null,
+				"frecency": 200,
+				"guid": "Qxss15SDErLi",
+				"lastVisitDate": 1762352822928,
+				"title": "Log in or sign up - OpenAI",
+				"url": "https://auth.openai.com/log-in-or-create-account",
+				"type": "history",
+				"favicon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8xNTIzXzI0MTQpIj4KPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIyNTYiIGZpbGw9IndoaXRlIi8+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMV8xNTIzXzI0MTQpIj4KPHBhdGggZD0iTTIxNS45MjMgMjA5LjQyOVYxNzcuMDE0QzIxNS45MjMgMTc0LjI4NCAyMTYuOTQ3IDE3Mi4yMzYgMjE5LjMzNCAxNzAuODcyTDI4NC41MDYgMTMzLjM0QzI5My4zNzggMTI4LjIyMyAzMDMuOTU1IDEyNS44MzUgMzE0Ljg3MiAxMjUuODM1QzM1NS44MTYgMTI1LjgzNSAzODEuNzUgMTU3LjU2OCAzODEuNzUgMTkxLjM0NkMzODEuNzUgMTkzLjczMyAzODEuNzUgMTk2LjQ2MyAzODEuNDA3IDE5OS4xOTNMMzEzLjg0OCAxNTkuNjEzQzMwOS43NTUgMTU3LjIyNSAzMDUuNjU4IDE1Ny4yMjUgMzAxLjU2NCAxNTkuNjEzTDIxNS45MjMgMjA5LjQyOVpNMzY4LjA5OSAzMzUuNjc1VjI1OC4yMkMzNjguMDk5IDI1My40NDIgMzY2LjA1MSAyNTAuMDMgMzYxLjk1OCAyNDcuNjQyTDI3Ni4zMTYgMTk3LjgyN0wzMDQuMjk0IDE4MS43ODlDMzA2LjY4MiAxODAuNDI2IDMwOC43MyAxODAuNDI2IDMxMS4xMTggMTgxLjc4OUwzNzYuMjg5IDIxOS4zMjFDMzk1LjA1NyAyMzAuMjQxIDQwNy42OCAyNTMuNDQyIDQwNy42OCAyNzUuOTZDNDA3LjY4IDMwMS44OTEgMzkyLjMyNyAzMjUuNzc2IDM2OC4wOTkgMzM1LjY3MlYzMzUuNjc1Wk0xOTUuNzkyIDI2Ny40MzRMMTY3LjgxMyAyNTEuMDU3QzE2NS40MjUgMjQ5LjY5NCAxNjQuNDAxIDI0Ny42NDYgMTY0LjQwMSAyNDQuOTE2VjE2OS44NTFDMTY0LjQwMSAxMzMuMzQzIDE5Mi4zOCAxMDUuNzA0IDIzMC4yNTQgMTA1LjcwNEMyNDQuNTg2IDEwNS43MDQgMjU3Ljg5MSAxMTAuNDgyIDI2OS4xNTMgMTE5LjAxMkwyMDEuOTM3IDE1Ny45MUMxOTcuODQzIDE2MC4yOTggMTk1Ljc5NSAxNjMuNzEgMTk1Ljc5NSAxNjguNDg4VjI2Ny40MzdMMTk1Ljc5MiAyNjcuNDM0Wk0yNTYuMDE1IDMwMi4yMzZMMjE1LjkyMyAyNzkuNzE4VjIzMS45NUwyNTYuMDE1IDIwOS40MzJMMjk2LjEwNCAyMzEuOTVWMjc5LjcxOEwyNTYuMDE1IDMwMi4yMzZaTTI4MS43NzYgNDA1Ljk2NEMyNjcuNDQ0IDQwNS45NjQgMjU0LjE0IDQwMS4xODYgMjQyLjg3NyAzOTIuNjU2TDMxMC4wOTQgMzUzLjc1OEMzMTQuMTg3IDM1MS4zNyAzMTYuMjM1IDM0Ny45NTggMzE2LjIzNSAzNDMuMThWMjQ0LjIzMUwzNDQuNTU3IDI2MC42MDhDMzQ2Ljk0NCAyNjEuOTcxIDM0Ny45NjggMjY0LjAxOSAzNDcuOTY4IDI2Ni43NDlWMzQxLjgxM0MzNDcuOTY4IDM3OC4zMjEgMzE5LjY0NyA0MDUuOTYxIDI4MS43NzYgNDA1Ljk2MVY0MDUuOTY0Wk0yMDAuOTA5IDMyOS44NzZMMTM1LjczOCAyOTIuMzQ0QzExNi45NyAyODEuNDI0IDEwNC4zNDcgMjU4LjIyMyAxMDQuMzQ3IDIzNS43MDVDMTA0LjM0NyAyMDkuNDMyIDEyMC4wNDIgMTg1Ljg4OSAxNDQuMjY3IDE3NS45OTNWMjUzLjc4N0MxNDQuMjY3IDI1OC41NjYgMTQ2LjMxNSAyNjEuOTc3IDE1MC40MDkgMjY0LjM2NUwyMzUuNzExIDMxMy44MzhMMjA3LjczMyAzMjkuODc2QzIwNS4zNDUgMzMxLjIzOSAyMDMuMjk3IDMzMS4yMzkgMjAwLjkwOSAzMjkuODc2Wk0xOTcuMTU4IDM4NS44MzNDMTU4LjYwMiAzODUuODMzIDEzMC4yODEgMzU2LjgzIDEzMC4yODEgMzIxLjAwNEMxMzAuMjgxIDMxOC4yNzQgMTMwLjYyMyAzMTUuNTQ0IDEzMC45NjMgMzEyLjgxNEwxOTguMTc5IDM1MS43MTNDMjAyLjI3MyAzNTQuMSAyMDYuMzY5IDM1NC4xIDIxMC40NjMgMzUxLjcxM0wyOTYuMTA0IDMwMi4yNFYzMzQuNjU0QzI5Ni4xMDQgMzM3LjM4NCAyOTUuMDggMzM5LjQzMiAyOTIuNjkzIDM0MC43OTZMMjI3LjUyMSAzNzguMzI4QzIxOC42NDkgMzgzLjQ0NSAyMDguMDcyIDM4NS44MzMgMTk3LjE1NSAzODUuODMzSDE5Ny4xNThaTTI4MS43NzYgNDI2LjQzNEMzMjMuMDYyIDQyNi40MzQgMzU3LjUyMiAzOTcuMDkyIDM2NS4zNzMgMzU4LjE5NEM0MDMuNTg2IDM0OC4yOTggNDI4LjE1MyAzMTIuNDcxIDQyOC4xNTMgMjc1Ljk2M0M0MjguMTUzIDI1Mi4wNzggNDE3LjkxOCAyMjguODc4IDM5OS40OTMgMjEyLjE1OUM0MDEuMTk5IDIwNC45OTMgNDAyLjIyMyAxOTcuODI3IDQwMi4yMjMgMTkwLjY2NEM0MDIuMjIzIDE0MS44NzMgMzYyLjY0MyAxMDUuMzYyIDMxNi45MiAxMDUuMzYyQzMwNy43MDkgMTA1LjM2MiAyOTguODM4IDEwNi43MjUgMjg5Ljk2NiAxMDkuNzk3QzI3NC42MSA5NC43ODM5IDI1My40NTUgODUuMjMwNSAyMzAuMjU0IDg1LjIzMDVDMTg4Ljk2OCA4NS4yMzA1IDE1NC41MDkgMTE0LjU3MiAxNDYuNjU4IDE1My40NzFDMTA4LjQ0NCAxNjMuMzY3IDgzLjg3NyAxOTkuMTkzIDgzLjg3NyAyMzUuNzAxQzgzLjg3NyAyNTkuNTg3IDk0LjExMjEgMjgyLjc4NyAxMTIuNTM3IDI5OS41MDZDMTEwLjgzMSAzMDYuNjcyIDEwOS44MDcgMzEzLjgzOCAxMDkuODA3IDMyMS4wMDFDMTA5LjgwNyAzNjkuNzkyIDE0OS4zODggNDA2LjMwMyAxOTUuMTEgNDA2LjMwM0MyMDQuMzIxIDQwNi4zMDMgMjEzLjE5MyA0MDQuOTQgMjIyLjA2NCA0MDEuODY3QzIzNy40MTcgNDE2Ljg4MSAyNTguNTcyIDQyNi40MzQgMjgxLjc3NiA0MjYuNDM0WiIgZmlsbD0iYmxhY2siLz4KPC9nPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE1MjNfMjQxNCI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMjU2IiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8Y2xpcFBhdGggaWQ9ImNsaXAxXzE1MjNfMjQxNCI+CjxyZWN0IHdpZHRoPSIzNDQuMjc2IiBoZWlnaHQ9IjM0MS4yMDQiIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4My44NzcgODUuMjMwNSkiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K",
+				"faviconLength": 2985,
+				"faviconRef": "",
+				"faviconSize": 65535,
+				"smallFavicon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8xNTIzXzI0MTQpIj4KPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIyNTYiIGZpbGw9IndoaXRlIi8+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMV8xNTIzXzI0MTQpIj4KPHBhdGggZD0iTTIxNS45MjMgMjA5LjQyOVYxNzcuMDE0QzIxNS45MjMgMTc0LjI4NCAyMTYuOTQ3IDE3Mi4yMzYgMjE5LjMzNCAxNzAuODcyTDI4NC41MDYgMTMzLjM0QzI5My4zNzggMTI4LjIyMyAzMDMuOTU1IDEyNS44MzUgMzE0Ljg3MiAxMjUuODM1QzM1NS44MTYgMTI1LjgzNSAzODEuNzUgMTU3LjU2OCAzODEuNzUgMTkxLjM0NkMzODEuNzUgMTkzLjczMyAzODEuNzUgMTk2LjQ2MyAzODEuNDA3IDE5OS4xOTNMMzEzLjg0OCAxNTkuNjEzQzMwOS43NTUgMTU3LjIyNSAzMDUuNjU4IDE1Ny4yMjUgMzAxLjU2NCAxNTkuNjEzTDIxNS45MjMgMjA5LjQyOVpNMzY4LjA5OSAzMzUuNjc1VjI1OC4yMkMzNjguMDk5IDI1My40NDIgMzY2LjA1MSAyNTAuMDMgMzYxLjk1OCAyNDcuNjQyTDI3Ni4zMTYgMTk3LjgyN0wzMDQuMjk0IDE4MS43ODlDMzA2LjY4MiAxODAuNDI2IDMwOC43MyAxODAuNDI2IDMxMS4xMTggMTgxLjc4OUwzNzYuMjg5IDIxOS4zMjFDMzk1LjA1NyAyMzAuMjQxIDQwNy42OCAyNTMuNDQyIDQwNy42OCAyNzUuOTZDNDA3LjY4IDMwMS44OTEgMzkyLjMyNyAzMjUuNzc2IDM2OC4wOTkgMzM1LjY3MlYzMzUuNjc1Wk0xOTUuNzkyIDI2Ny40MzRMMTY3LjgxMyAyNTEuMDU3QzE2NS40MjUgMjQ5LjY5NCAxNjQuNDAxIDI0Ny42NDYgMTY0LjQwMSAyNDQuOTE2VjE2OS44NTFDMTY0LjQwMSAxMzMuMzQzIDE5Mi4zOCAxMDUuNzA0IDIzMC4yNTQgMTA1LjcwNEMyNDQuNTg2IDEwNS43MDQgMjU3Ljg5MSAxMTAuNDgyIDI2OS4xNTMgMTE5LjAxMkwyMDEuOTM3IDE1Ny45MUMxOTcuODQzIDE2MC4yOTggMTk1Ljc5NSAxNjMuNzEgMTk1Ljc5NSAxNjguNDg4VjI2Ny40MzdMMTk1Ljc5MiAyNjcuNDM0Wk0yNTYuMDE1IDMwMi4yMzZMMjE1LjkyMyAyNzkuNzE4VjIzMS45NUwyNTYuMDE1IDIwOS40MzJMMjk2LjEwNCAyMzEuOTVWMjc5LjcxOEwyNTYuMDE1IDMwMi4yMzZaTTI4MS43NzYgNDA1Ljk2NEMyNjcuNDQ0IDQwNS45NjQgMjU0LjE0IDQwMS4xODYgMjQyLjg3NyAzOTIuNjU2TDMxMC4wOTQgMzUzLjc1OEMzMTQuMTg3IDM1MS4zNyAzMTYuMjM1IDM0Ny45NTggMzE2LjIzNSAzNDMuMThWMjQ0LjIzMUwzNDQuNTU3IDI2MC42MDhDMzQ2Ljk0NCAyNjEuOTcxIDM0Ny45NjggMjY0LjAxOSAzNDcuOTY4IDI2Ni43NDlWMzQxLjgxM0MzNDcuOTY4IDM3OC4zMjEgMzE5LjY0NyA0MDUuOTYxIDI4MS43NzYgNDA1Ljk2MVY0MDUuOTY0Wk0yMDAuOTA5IDMyOS44NzZMMTM1LjczOCAyOTIuMzQ0QzExNi45NyAyODEuNDI0IDEwNC4zNDcgMjU4LjIyMyAxMDQuMzQ3IDIzNS43MDVDMTA0LjM0NyAyMDkuNDMyIDEyMC4wNDIgMTg1Ljg4OSAxNDQuMjY3IDE3NS45OTNWMjUzLjc4N0MxNDQuMjY3IDI1OC41NjYgMTQ2LjMxNSAyNjEuOTc3IDE1MC40MDkgMjY0LjM2NUwyMzUuNzExIDMxMy44MzhMMjA3LjczMyAzMjkuODc2QzIwNS4zNDUgMzMxLjIzOSAyMDMuMjk3IDMzMS4yMzkgMjAwLjkwOSAzMjkuODc2Wk0xOTcuMTU4IDM4NS44MzNDMTU4LjYwMiAzODUuODMzIDEzMC4yODEgMzU2LjgzIDEzMC4yODEgMzIxLjAwNEMxMzAuMjgxIDMxOC4yNzQgMTMwLjYyMyAzMTUuNTQ0IDEzMC45NjMgMzEyLjgxNEwxOTguMTc5IDM1MS43MTNDMjAyLjI3MyAzNTQuMSAyMDYuMzY5IDM1NC4xIDIxMC40NjMgMzUxLjcxM0wyOTYuMTA0IDMwMi4yNFYzMzQuNjU0QzI5Ni4xMDQgMzM3LjM4NCAyOTUuMDggMzM5LjQzMiAyOTIuNjkzIDM0MC43OTZMMjI3LjUyMSAzNzguMzI4QzIxOC42NDkgMzgzLjQ0NSAyMDguMDcyIDM4NS44MzMgMTk3LjE1NSAzODUuODMzSDE5Ny4xNThaTTI4MS43NzYgNDI2LjQzNEMzMjMuMDYyIDQyNi40MzQgMzU3LjUyMiAzOTcuMDkyIDM2NS4zNzMgMzU4LjE5NEM0MDMuNTg2IDM0OC4yOTggNDI4LjE1MyAzMTIuNDcxIDQyOC4xNTMgMjc1Ljk2M0M0MjguMTUzIDI1Mi4wNzggNDE3LjkxOCAyMjguODc4IDM5OS40OTMgMjEyLjE1OUM0MDEuMTk5IDIwNC45OTMgNDAyLjIyMyAxOTcuODI3IDQwMi4yMjMgMTkwLjY2NEM0MDIuMjIzIDE0MS44NzMgMzYyLjY0MyAxMDUuMzYyIDMxNi45MiAxMDUuMzYyQzMwNy43MDkgMTA1LjM2MiAyOTguODM4IDEwNi43MjUgMjg5Ljk2NiAxMDkuNzk3QzI3NC42MSA5NC43ODM5IDI1My40NTUgODUuMjMwNSAyMzAuMjU0IDg1LjIzMDVDMTg4Ljk2OCA4NS4yMzA1IDE1NC41MDkgMTE0LjU3MiAxNDYuNjU4IDE1My40NzFDMTA4LjQ0NCAxNjMuMzY3IDgzLjg3NyAxOTkuMTkzIDgzLjg3NyAyMzUuNzAxQzgzLjg3NyAyNTkuNTg3IDk0LjExMjEgMjgyLjc4NyAxMTIuNTM3IDI5OS41MDZDMTEwLjgzMSAzMDYuNjcyIDEwOS44MDcgMzEzLjgzOCAxMDkuODA3IDMyMS4wMDFDMTA5LjgwNyAzNjkuNzkyIDE0OS4zODggNDA2LjMwMyAxOTUuMTEgNDA2LjMwM0MyMDQuMzIxIDQwNi4zMDMgMjEzLjE5MyA0MDQuOTQgMjIyLjA2NCA0MDEuODY3QzIzNy40MTcgNDE2Ljg4MSAyNTguNTcyIDQyNi40MzQgMjgxLjc3NiA0MjYuNDM0WiIgZmlsbD0iYmxhY2siLz4KPC9nPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE1MjNfMjQxNCI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMjU2IiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8Y2xpcFBhdGggaWQ9ImNsaXAxXzE1MjNfMjQxNCI+CjxyZWN0IHdpZHRoPSIzNDQuMjc2IiBoZWlnaHQ9IjM0MS4yMDQiIGZpbGw9IndoaXRlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4My44NzcgODUuMjMwNSkiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K",
+				"smallFaviconLength": 2985,
+				"smallFaviconRef": "",
+				"smallFaviconSize": 65535,
+				"hostname": "auth.openai",
+				"typedBonus": true
+			},
+			{
+				"bookmarkGuid": null,
+				"frecency": 140,
+				"guid": "L6UqlncwW7DR",
+				"lastVisitDate": 1762352873260,
+				"title": "ChatGPT",
+				"url": "https://chatgpt.com/",
+				"type": "history",
+				"favicon": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMTgwIgogIGhlaWdodD0iMTgwIgogIHZpZXdCb3g9IjAgMCAxODAgMTgwIgogIGZpbGw9Im5vbmUiCj4KICA8c3R5bGU+CiAgICA6cm9vdCB7CiAgICAgIGZpbGw6ICMwMDA7CiAgICB9CiAgICBAbWVkaWEgKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKSB7CiAgICAgIDpyb290IHsKICAgICAgICBmaWxsOiAjZmZmOwogICAgICB9CiAgICB9CiAgPC9zdHlsZT4KICA8cGF0aAogICAgZD0iTTEwMS4yMjggMTY0LjI0N0M5Ni4yNzc2IDE2NC4yNDcgOTEuNTc1MSAxNjMuMzA3IDg3LjEyMDEgMTYxLjQyNkM4Mi42NjUxIDE1OS41NDUgNzguNzA1MSAxNTYuOTIxIDc1LjI0MDEgMTUzLjU1NUM3MS40NzgxIDE1NC44NDIgNjcuNTY3NiAxNTUuNDg2IDYzLjUwODYgMTU1LjQ4NkM1Ni44NzU2IDE1NS40ODYgNTAuNzM3NiAxNTMuODUyIDQ1LjA5NDYgMTUwLjU4NUMzOS40NTE2IDE0Ny4zMTggMzQuODk3NiAxNDIuODYzIDMxLjQzMjYgMTM3LjIyQzI4LjA2NjYgMTMxLjU3NyAyNi4zODM2IDEyNS4yOTEgMjYuMzgzNiAxMTguMzYxQzI2LjM4MzYgMTE1LjQ5IDI2Ljc3OTYgMTEyLjM3MSAyNy41NzE2IDEwOS4wMDVDMjMuNjExNiAxMDUuMzQyIDIwLjU0MjYgMTAxLjEzNSAxOC4zNjQ2IDk2LjM4MjhDMTYuMTg2NiA5MS41MzE4IDE1LjA5NzYgODYuNDgyOCAxNS4wOTc2IDgxLjIzNThDMTUuMDk3NiA3NS44ODk4IDE2LjIzNjEgNzAuNzQxOCAxOC41MTMxIDY1Ljc5MThDMjAuNzkwMSA2MC44NDE4IDIzLjk1ODEgNTYuNTg0OCAyOC4wMTcxIDUzLjAyMDhDMzIuMTc1MSA0OS4zNTc4IDM2Ljk3NjYgNDYuODMzMyA0Mi40MjE2IDQ1LjQ0NzNDNDMuNTEwNiAzOS44MDQzIDQ1Ljc4NzYgMzQuNzU1MyA0OS4yNTI2IDMwLjMwMDNDNTIuODE2NiAyNS43NDYzIDU3LjE3MjYgMjIuMTgyMyA2Mi4zMjA2IDE5LjYwODNDNjcuNDY4NiAxNy4wMzQzIDcyLjk2MzEgMTUuNzQ3MyA3OC44MDQxIDE1Ljc0NzNDODMuNzU0MSAxNS43NDczIDg4LjQ1NjYgMTYuNjg3OCA5Mi45MTE2IDE4LjU2ODhDOTcuMzY2NiAyMC40NDk4IDEwMS4zMjcgMjMuMDczMyAxMDQuNzkyIDI2LjQzOTNDMTA4LjU1NCAyNS4xNTIzIDExMi40NjQgMjQuNTA4OCAxMTYuNTIzIDI0LjUwODhDMTIzLjE1NiAyNC41MDg4IDEyOS4yOTQgMjYuMTQyMyAxMzQuOTM3IDI5LjQwOTNDMTQwLjU4IDMyLjY3NjMgMTQ1LjA4NSAzNy4xMzEzIDE0OC40NTEgNDIuNzc0M0MxNTEuOTE2IDQ4LjQxNzMgMTUzLjY0OCA1NC43MDM4IDE1My42NDggNjEuNjMzOEMxNTMuNjQ4IDY0LjUwNDggMTUzLjI1MiA2Ny42MjMzIDE1Mi40NiA3MC45ODkzQzE1Ni40MiA3NC42NTIzIDE1OS40ODkgNzguOTA5MyAxNjEuNjY3IDgzLjc2MDNDMTYzLjg0NSA4OC41MTIzIDE2NC45MzQgOTMuNTExOCAxNjQuOTM0IDk4Ljc1ODhDMTY0LjkzNCAxMDQuMTA1IDE2My43OTYgMTA5LjI1MyAxNjEuNTE5IDExNC4yMDNDMTU5LjI0MiAxMTkuMTUzIDE1Ni4wMjQgMTIzLjQ1OSAxNTEuODY2IDEyNy4xMjJDMTQ3LjgwNyAxMzAuNjg2IDE0My4wNTUgMTMzLjE2MSAxMzcuNjEgMTM0LjU0N0MxMzYuNTIxIDE0MC4xOSAxMzQuMTk1IDE0NS4yMzkgMTMwLjYzMSAxNDkuNjk0QzEyNy4xNjYgMTU0LjI0OCAxMjIuODU5IDE1Ny44MTIgMTE3LjcxMSAxNjAuMzg2QzExMi41NjMgMTYyLjk2IDEwNy4wNjkgMTY0LjI0NyAxMDEuMjI4IDE2NC4yNDdaTTY0LjU0ODEgMTQ1LjY4NUM2OS40OTgxIDE0NS42ODUgNzMuODA0NiAxNDQuNjQ1IDc3LjQ2NzYgMTQyLjU2NkwxMDUuMzg2IDEyNi41MjhDMTA2LjM3NiAxMjUuODM1IDEwNi44NzEgMTI0Ljg5NSAxMDYuODcxIDEyMy43MDdWMTEwLjkzNkw3MC45MzM2IDEzMS41NzdDNjguNzU1NiAxMzIuODY0IDY2LjU3NzYgMTMyLjg2NCA2NC4zOTk2IDEzMS41NzdMMzYuMzMzMSAxMTUuMzkxQzM2LjMzMzEgMTE1LjY4OCAzNi4yODM2IDExNi4wMzQgMzYuMTg0NiAxMTYuNDNDMzYuMTg0NiAxMTYuODI2IDM2LjE4NDYgMTE3LjQyIDM2LjE4NDYgMTE4LjIxMkMzNi4xODQ2IDEyMy4yNjEgMzcuMzcyNiAxMjcuOTE0IDM5Ljc0ODYgMTMyLjE3MUM0Mi4yMjM2IDEzNi4zMjkgNDUuNjM5MSAxMzkuNTk2IDQ5Ljk5NTEgMTQxLjk3MkM1NC4zNTExIDE0NC40NDcgNTkuMjAyMSAxNDUuNjg1IDY0LjU0ODEgMTQ1LjY4NVpNNjYuMDMzMSAxMjEuNDc5QzY2LjYyNzEgMTIxLjc3NiA2Ny4xNzE2IDEyMS45MjUgNjcuNjY2NiAxMjEuOTI1QzY4LjE2MTYgMTIxLjkyNSA2OC42NTY2IDEyMS43NzYgNjkuMTUxNiAxMjEuNDc5TDgwLjI4OTEgMTE1LjA5NEw0NC41MDA2IDk0LjMwMzhDNDIuMzIyNiA5My4wMTY4IDQxLjIzMzYgOTEuMDg2MyA0MS4yMzM2IDg4LjUxMjNWNTYuMjg3OEMzNi4yODM2IDU4LjQ2NTggMzIuMzIzNiA2MS44MzE4IDI5LjM1MzYgNjYuMzg1OEMyNi4zODM2IDcwLjg0MDggMjQuODk4NiA3NS43OTA4IDI0Ljg5ODYgODEuMjM1OEMyNC44OTg2IDg2LjA4NjggMjYuMTM2MSA5MC43Mzk4IDI4LjYxMTEgOTUuMTk0OEMzMS4wODYxIDk5LjY0OTggMzQuMzAzNiAxMDMuMDE2IDM4LjI2MzYgMTA1LjI5M0w2Ni4wMzMxIDEyMS40NzlaTTEwMS4yMjggMTU0LjQ0NkMxMDYuNDc1IDE1NC40NDYgMTExLjIyNyAxNTMuMjU4IDExNS40ODQgMTUwLjg4MkMxMTkuNzQxIDE0OC41MDYgMTIzLjEwNyAxNDUuMjM5IDEyNS41ODIgMTQxLjA4MUMxMjguMDU3IDEzNi45MjMgMTI5LjI5NCAxMzIuMjcgMTI5LjI5NCAxMjcuMTIyVjk1LjA0NjNDMTI5LjI5NCA5My44NTgzIDEyOC43OTkgOTIuOTY3MyAxMjcuODA5IDkyLjM3MzNMMTE2LjUyMyA4NS44MzkzVjEyNy4yNzFDMTE2LjUyMyAxMjkuODQ1IDExNS40MzQgMTMxLjc3NSAxMTMuMjU2IDEzMy4wNjJMODUuMTg5NiAxNDkuMjQ5QzkwLjA0MDYgMTUyLjcxNCA5NS4zODY2IDE1NC40NDYgMTAxLjIyOCAxNTQuNDQ2Wk0xMDYuODcxIDEwMC4wOTVWNzkuODk5M0w5MC4wOSA3MC4zOTUzTDczLjE2MTEgNzkuODk5M1YxMDAuMDk1TDkwLjA5IDEwOS41OTlMMTA2Ljg3MSAxMDAuMDk1Wk02My41MDg2IDUyLjcyMzhDNjMuNTA4NiA1MC4xNDk4IDY0LjU5NzYgNDguMjE5MyA2Ni43NzU2IDQ2LjkzMjNMOTQuODQyMSAzMC43NDU4Qzg5Ljk5MTEgMjcuMjgwOCA4NC42NDUxIDI1LjU0ODMgNzguODA0MSAyNS41NDgzQzczLjU1NzEgMjUuNTQ4MyA2OC44MDUxIDI2LjczNjMgNjQuNTQ4MSAyOS4xMTIzQzYwLjI5MTEgMzEuNDg4MyA1Ni45MjUxIDM0Ljc1NTMgNTQuNDUwMSAzOC45MTMzQzUyLjA3NDEgNDMuMDcxMyA1MC44ODYxIDQ3LjcyNDMgNTAuODg2MSA1Mi44NzIzVjg0Ljc5OThDNTAuODg2MSA4NS45ODc4IDUxLjM4MTEgODYuOTI4MyA1Mi4zNzExIDg3LjYyMTNMNjMuNTA4NiA5NC4xNTUzVjUyLjcyMzhaTTEzOC45NDcgMTIzLjcwN0MxNDMuODk3IDEyMS41MjkgMTQ3LjgwNyAxMTguMTYzIDE1MC42NzggMTEzLjYwOUMxNTMuNjQ4IDEwOS4wNTUgMTU1LjEzMyAxMDQuMTA1IDE1NS4xMzMgOTguNzU4OEMxNTUuMTMzIDkzLjkwNzggMTUzLjg5NiA4OS4yNTQ4IDE1MS40MjEgODQuNzk5OEMxNDguOTQ2IDgwLjM0NDggMTQ1LjcyOCA3Ni45Nzg4IDE0MS43NjggNzQuNzAxOEwxMTMuOTk5IDU4LjY2MzhDMTEzLjQwNSA1OC4yNjc4IDExMi44NiA1OC4xMTkzIDExMi4zNjUgNTguMjE4M0MxMTEuODcgNTguMjE4MyAxMTEuMzc1IDU4LjM2NjggMTEwLjg4IDU4LjY2MzhMOTkuNzQyNiA2NC45MDA4TDEzNS42OCA4NS44MzkzQzEzNi43NjkgODYuNDMzMyAxMzcuNTYxIDg3LjIyNTMgMTM4LjA1NiA4OC4yMTUzQzEzOC42NSA4OS4xMDYzIDEzOC45NDcgOTAuMTk1MyAxMzguOTQ3IDkxLjQ4MjNWMTIzLjcwN1pNMTA5LjA5OCA0OC4yNjg4QzExMS4yNzYgNDYuODgyOCAxMTMuNDU0IDQ2Ljg4MjggMTE1LjYzMiA0OC4yNjg4TDE0My44NDcgNjQuNzUyM0MxNDMuODQ3IDY0LjA1OTMgMTQzLjg0NyA2My4xNjgzIDE0My44NDcgNjIuMDc5M0MxNDMuODQ3IDU3LjMyNzMgMTQyLjY1OSA1Mi44MjI4IDE0MC4yODMgNDguNTY1OEMxMzguMDA2IDQ0LjIwOTggMTM0LjY5IDQwLjc0NDggMTMwLjMzNCAzOC4xNzA4QzEyNi4wNzcgMzUuNTk2OCAxMjEuMTI3IDM0LjMwOTggMTE1LjQ4NCAzNC4zMDk4QzExMC41MzQgMzQuMzA5OCAxMDYuMjI3IDM1LjM0OTMgMTAyLjU2NCAzNy40MjgzTDc0LjY0NjEgNTMuNDY2M0M3My42NTYxIDU0LjE1OTMgNzMuMTYxMSA1NS4wOTk4IDczLjE2MTEgNTYuMjg3OFY2OS4wNTg4TDEwOS4wOTggNDguMjY4OFoiCiAgLz4KPC9zdmc+Cg==",
+				"faviconLength": 4258,
+				"faviconRef": "",
+				"faviconSize": 65535,
+				"smallFavicon": "data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMTgwIgogIGhlaWdodD0iMTgwIgogIHZpZXdCb3g9IjAgMCAxODAgMTgwIgogIGZpbGw9Im5vbmUiCj4KICA8c3R5bGU+CiAgICA6cm9vdCB7CiAgICAgIGZpbGw6ICMwMDA7CiAgICB9CiAgICBAbWVkaWEgKHByZWZlcnMtY29sb3Itc2NoZW1lOiBkYXJrKSB7CiAgICAgIDpyb290IHsKICAgICAgICBmaWxsOiAjZmZmOwogICAgICB9CiAgICB9CiAgPC9zdHlsZT4KICA8cGF0aAogICAgZD0iTTEwMS4yMjggMTY0LjI0N0M5Ni4yNzc2IDE2NC4yNDcgOTEuNTc1MSAxNjMuMzA3IDg3LjEyMDEgMTYxLjQyNkM4Mi42NjUxIDE1OS41NDUgNzguNzA1MSAxNTYuOTIxIDc1LjI0MDEgMTUzLjU1NUM3MS40NzgxIDE1NC44NDIgNjcuNTY3NiAxNTUuNDg2IDYzLjUwODYgMTU1LjQ4NkM1Ni44NzU2IDE1NS40ODYgNTAuNzM3NiAxNTMuODUyIDQ1LjA5NDYgMTUwLjU4NUMzOS40NTE2IDE0Ny4zMTggMzQuODk3NiAxNDIuODYzIDMxLjQzMjYgMTM3LjIyQzI4LjA2NjYgMTMxLjU3NyAyNi4zODM2IDEyNS4yOTEgMjYuMzgzNiAxMTguMzYxQzI2LjM4MzYgMTE1LjQ5IDI2Ljc3OTYgMTEyLjM3MSAyNy41NzE2IDEwOS4wMDVDMjMuNjExNiAxMDUuMzQyIDIwLjU0MjYgMTAxLjEzNSAxOC4zNjQ2IDk2LjM4MjhDMTYuMTg2NiA5MS41MzE4IDE1LjA5NzYgODYuNDgyOCAxNS4wOTc2IDgxLjIzNThDMTUuMDk3NiA3NS44ODk4IDE2LjIzNjEgNzAuNzQxOCAxOC41MTMxIDY1Ljc5MThDMjAuNzkwMSA2MC44NDE4IDIzLjk1ODEgNTYuNTg0OCAyOC4wMTcxIDUzLjAyMDhDMzIuMTc1MSA0OS4zNTc4IDM2Ljk3NjYgNDYuODMzMyA0Mi40MjE2IDQ1LjQ0NzNDNDMuNTEwNiAzOS44MDQzIDQ1Ljc4NzYgMzQuNzU1MyA0OS4yNTI2IDMwLjMwMDNDNTIuODE2NiAyNS43NDYzIDU3LjE3MjYgMjIuMTgyMyA2Mi4zMjA2IDE5LjYwODNDNjcuNDY4NiAxNy4wMzQzIDcyLjk2MzEgMTUuNzQ3MyA3OC44MDQxIDE1Ljc0NzNDODMuNzU0MSAxNS43NDczIDg4LjQ1NjYgMTYuNjg3OCA5Mi45MTE2IDE4LjU2ODhDOTcuMzY2NiAyMC40NDk4IDEwMS4zMjcgMjMuMDczMyAxMDQuNzkyIDI2LjQzOTNDMTA4LjU1NCAyNS4xNTIzIDExMi40NjQgMjQuNTA4OCAxMTYuNTIzIDI0LjUwODhDMTIzLjE1NiAyNC41MDg4IDEyOS4yOTQgMjYuMTQyMyAxMzQuOTM3IDI5LjQwOTNDMTQwLjU4IDMyLjY3NjMgMTQ1LjA4NSAzNy4xMzEzIDE0OC40NTEgNDIuNzc0M0MxNTEuOTE2IDQ4LjQxNzMgMTUzLjY0OCA1NC43MDM4IDE1My42NDggNjEuNjMzOEMxNTMuNjQ4IDY0LjUwNDggMTUzLjI1MiA2Ny42MjMzIDE1Mi40NiA3MC45ODkzQzE1Ni40MiA3NC42NTIzIDE1OS40ODkgNzguOTA5MyAxNjEuNjY3IDgzLjc2MDNDMTYzLjg0NSA4OC41MTIzIDE2NC45MzQgOTMuNTExOCAxNjQuOTM0IDk4Ljc1ODhDMTY0LjkzNCAxMDQuMTA1IDE2My43OTYgMTA5LjI1MyAxNjEuNTE5IDExNC4yMDNDMTU5LjI0MiAxMTkuMTUzIDE1Ni4wMjQgMTIzLjQ1OSAxNTEuODY2IDEyNy4xMjJDMTQ3LjgwNyAxMzAuNjg2IDE0My4wNTUgMTMzLjE2MSAxMzcuNjEgMTM0LjU0N0MxMzYuNTIxIDE0MC4xOSAxMzQuMTk1IDE0NS4yMzkgMTMwLjYzMSAxNDkuNjk0QzEyNy4xNjYgMTU0LjI0OCAxMjIuODU5IDE1Ny44MTIgMTE3LjcxMSAxNjAuMzg2QzExMi41NjMgMTYyLjk2IDEwNy4wNjkgMTY0LjI0NyAxMDEuMjI4IDE2NC4yNDdaTTY0LjU0ODEgMTQ1LjY4NUM2OS40OTgxIDE0NS42ODUgNzMuODA0NiAxNDQuNjQ1IDc3LjQ2NzYgMTQyLjU2NkwxMDUuMzg2IDEyNi41MjhDMTA2LjM3NiAxMjUuODM1IDEwNi44NzEgMTI0Ljg5NSAxMDYuODcxIDEyMy43MDdWMTEwLjkzNkw3MC45MzM2IDEzMS41NzdDNjguNzU1NiAxMzIuODY0IDY2LjU3NzYgMTMyLjg2NCA2NC4zOTk2IDEzMS41NzdMMzYuMzMzMSAxMTUuMzkxQzM2LjMzMzEgMTE1LjY4OCAzNi4yODM2IDExNi4wMzQgMzYuMTg0NiAxMTYuNDNDMzYuMTg0NiAxMTYuODI2IDM2LjE4NDYgMTE3LjQyIDM2LjE4NDYgMTE4LjIxMkMzNi4xODQ2IDEyMy4yNjEgMzcuMzcyNiAxMjcuOTE0IDM5Ljc0ODYgMTMyLjE3MUM0Mi4yMjM2IDEzNi4zMjkgNDUuNjM5MSAxMzkuNTk2IDQ5Ljk5NTEgMTQxLjk3MkM1NC4zNTExIDE0NC40NDcgNTkuMjAyMSAxNDUuNjg1IDY0LjU0ODEgMTQ1LjY4NVpNNjYuMDMzMSAxMjEuNDc5QzY2LjYyNzEgMTIxLjc3NiA2Ny4xNzE2IDEyMS45MjUgNjcuNjY2NiAxMjEuOTI1QzY4LjE2MTYgMTIxLjkyNSA2OC42NTY2IDEyMS43NzYgNjkuMTUxNiAxMjEuNDc5TDgwLjI4OTEgMTE1LjA5NEw0NC41MDA2IDk0LjMwMzhDNDIuMzIyNiA5My4wMTY4IDQxLjIzMzYgOTEuMDg2MyA0MS4yMzM2IDg4LjUxMjNWNTYuMjg3OEMzNi4yODM2IDU4LjQ2NTggMzIuMzIzNiA2MS44MzE4IDI5LjM1MzYgNjYuMzg1OEMyNi4zODM2IDcwLjg0MDggMjQuODk4NiA3NS43OTA4IDI0Ljg5ODYgODEuMjM1OEMyNC44OTg2IDg2LjA4NjggMjYuMTM2MSA5MC43Mzk4IDI4LjYxMTEgOTUuMTk0OEMzMS4wODYxIDk5LjY0OTggMzQuMzAzNiAxMDMuMDE2IDM4LjI2MzYgMTA1LjI5M0w2Ni4wMzMxIDEyMS40NzlaTTEwMS4yMjggMTU0LjQ0NkMxMDYuNDc1IDE1NC40NDYgMTExLjIyNyAxNTMuMjU4IDExNS40ODQgMTUwLjg4MkMxMTkuNzQxIDE0OC41MDYgMTIzLjEwNyAxNDUuMjM5IDEyNS41ODIgMTQxLjA4MUMxMjguMDU3IDEzNi45MjMgMTI5LjI5NCAxMzIuMjcgMTI5LjI5NCAxMjcuMTIyVjk1LjA0NjNDMTI5LjI5NCA5My44NTgzIDEyOC43OTkgOTIuOTY3MyAxMjcuODA5IDkyLjM3MzNMMTE2LjUyMyA4NS44MzkzVjEyNy4yNzFDMTE2LjUyMyAxMjkuODQ1IDExNS40MzQgMTMxLjc3NSAxMTMuMjU2IDEzMy4wNjJMODUuMTg5NiAxNDkuMjQ5QzkwLjA0MDYgMTUyLjcxNCA5NS4zODY2IDE1NC40NDYgMTAxLjIyOCAxNTQuNDQ2Wk0xMDYuODcxIDEwMC4wOTVWNzkuODk5M0w5MC4wOSA3MC4zOTUzTDczLjE2MTEgNzkuODk5M1YxMDAuMDk1TDkwLjA5IDEwOS41OTlMMTA2Ljg3MSAxMDAuMDk1Wk02My41MDg2IDUyLjcyMzhDNjMuNTA4NiA1MC4xNDk4IDY0LjU5NzYgNDguMjE5MyA2Ni43NzU2IDQ2LjkzMjNMOTQuODQyMSAzMC43NDU4Qzg5Ljk5MTEgMjcuMjgwOCA4NC42NDUxIDI1LjU0ODMgNzguODA0MSAyNS41NDgzQzczLjU1NzEgMjUuNTQ4MyA2OC44MDUxIDI2LjczNjMgNjQuNTQ4MSAyOS4xMTIzQzYwLjI5MTEgMzEuNDg4MyA1Ni45MjUxIDM0Ljc1NTMgNTQuNDUwMSAzOC45MTMzQzUyLjA3NDEgNDMuMDcxMyA1MC44ODYxIDQ3LjcyNDMgNTAuODg2MSA1Mi44NzIzVjg0Ljc5OThDNTAuODg2MSA4NS45ODc4IDUxLjM4MTEgODYuOTI4MyA1Mi4zNzExIDg3LjYyMTNMNjMuNTA4NiA5NC4xNTUzVjUyLjcyMzhaTTEzOC45NDcgMTIzLjcwN0MxNDMuODk3IDEyMS41MjkgMTQ3LjgwNyAxMTguMTYzIDE1MC42NzggMTEzLjYwOUMxNTMuNjQ4IDEwOS4wNTUgMTU1LjEzMyAxMDQuMTA1IDE1NS4xMzMgOTguNzU4OEMxNTUuMTMzIDkzLjkwNzggMTUzLjg5NiA4OS4yNTQ4IDE1MS40MjEgODQuNzk5OEMxNDguOTQ2IDgwLjM0NDggMTQ1LjcyOCA3Ni45Nzg4IDE0MS43NjggNzQuNzAxOEwxMTMuOTk5IDU4LjY2MzhDMTEzLjQwNSA1OC4yNjc4IDExMi44NiA1OC4xMTkzIDExMi4zNjUgNTguMjE4M0MxMTEuODcgNTguMjE4MyAxMTEuMzc1IDU4LjM2NjggMTEwLjg4IDU4LjY2MzhMOTkuNzQyNiA2NC45MDA4TDEzNS42OCA4NS44MzkzQzEzNi43NjkgODYuNDMzMyAxMzcuNTYxIDg3LjIyNTMgMTM4LjA1NiA4OC4yMTUzQzEzOC42NSA4OS4xMDYzIDEzOC45NDcgOTAuMTk1MyAxMzguOTQ3IDkxLjQ4MjNWMTIzLjcwN1pNMTA5LjA5OCA0OC4yNjg4QzExMS4yNzYgNDYuODgyOCAxMTMuNDU0IDQ2Ljg4MjggMTE1LjYzMiA0OC4yNjg4TDE0My44NDcgNjQuNzUyM0MxNDMuODQ3IDY0LjA1OTMgMTQzLjg0NyA2My4xNjgzIDE0My44NDcgNjIuMDc5M0MxNDMuODQ3IDU3LjMyNzMgMTQyLjY1OSA1Mi44MjI4IDE0MC4yODMgNDguNTY1OEMxMzguMDA2IDQ0LjIwOTggMTM0LjY5IDQwLjc0NDggMTMwLjMzNCAzOC4xNzA4QzEyNi4wNzcgMzUuNTk2OCAxMjEuMTI3IDM0LjMwOTggMTE1LjQ4NCAzNC4zMDk4QzExMC41MzQgMzQuMzA5OCAxMDYuMjI3IDM1LjM0OTMgMTAyLjU2NCAzNy40MjgzTDc0LjY0NjEgNTMuNDY2M0M3My42NTYxIDU0LjE1OTMgNzMuMTYxMSA1NS4wOTk4IDczLjE2MTEgNTYuMjg3OFY2OS4wNTg4TDEwOS4wOTggNDguMjY4OFoiCiAgLz4KPC9zdmc+Cg==",
+				"smallFaviconLength": 4258,
+				"smallFaviconRef": "",
+				"smallFaviconSize": 65535,
+				"hostname": "chatgpt",
 				"typedBonus": true
 			},
 			{
@@ -956,7 +994,7 @@ window.__STARTUP_STATE__ = {
 		"feeds": {
 			"data": {
 				"https://merino.services.mozilla.com/api/v1/curated-recommendations": {
-					"lastUpdated": 1762351336258,
+					"lastUpdated": 1762353147294,
 					"personalized": true,
 					"data": {
 						"settings": {},
@@ -976,7 +1014,7 @@ window.__STARTUP_STATE__ = {
 								"publisher": "BBC",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/ef08d9fc-4505-4e74-91f5-e07594b072ff.webp",
 								"received_rank": 0,
-								"recommended_at": 1762351336063,
+								"recommended_at": 1762353147155,
 								"title": "What a baby’s first poo can tell you about their future health",
 								"topic": "society-parenting",
 								"url": "https://www.bbc.com/future/article/20251103-what-a-babys-first-poo-can-tell-you-about-their-future-health?utm_source=firefox-newtab-en-intl",
@@ -995,29 +1033,10 @@ window.__STARTUP_STATE__ = {
 								"publisher": "Firstpost",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/4cb0c674-00e3-4931-b570-bb61d6aec32f.jpeg",
 								"received_rank": 1,
-								"recommended_at": 1762351336063,
+								"recommended_at": 1762353147155,
 								"title": "How Mohsin Naqvi Plans to Avoid Confrontation With BCCI at ICC Meeting Over Asia Cup Trophy",
 								"topic": "sports",
 								"url": "https://www.firstpost.com/firstcricket/mohsin-naqvi-to-skip-icc-meeting-dubai-over-asia-cup-trophy-bcci-confrontation-13947864.html?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "207a9260-371a-4da3-9a2b-9e5570522438",
-								"scheduled_corpus_item_id": "aebf1b9a-6a12-451a-a986-d72195ecc6d2",
-								"corpus_item_id": "207a9260-371a-4da3-9a2b-9e5570522438",
-								"features": {
-									"t_career": 1
-								},
-								"excerpt": "Many employers and co-workers have voiced exasperation at Gen-Zers’ reputed resistance—if not defiance—to conforming with traditional workplace roles and demands.",
-								"icon_src": null,
-								"isTimeSensitive": false,
-								"publisher": "Inc. Magazine",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/4fd9eaf4-8bcd-4cfe-aded-2bcb02324904.jpeg",
-								"received_rank": 2,
-								"recommended_at": 1762351336063,
-								"title": "Most Gen-Z Employees See Traditional Career Paths Coming to an End",
-								"topic": "career",
-								"url": "https://www.inc.com/bruce-crumley/most-gen-z-employees-see-traditional-career-paths-coming-to-an-end/91255920?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1032,8 +1051,8 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "ScienceAlert",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/bf3f0330-b695-415e-9c33-c31ec032fe28.jpeg",
-								"received_rank": 3,
-								"recommended_at": 1762351336063,
+								"received_rank": 2,
+								"recommended_at": 1762353147155,
 								"title": "One Simple Japanese Eating Habit Is Linked to Lower Weight Gain",
 								"topic": "health",
 								"url": "https://www.sciencealert.com/one-simple-japanese-eating-habit-is-linked-to-lower-weight-gain?utm_source=firefox-newtab-en-intl",
@@ -1051,68 +1070,11 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "Euronews",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/5f540833-9bcb-4abc-b889-2579f54fece7.jpeg",
-								"received_rank": 4,
-								"recommended_at": 1762351336063,
+								"received_rank": 3,
+								"recommended_at": 1762353147155,
 								"title": "Maldives Bans Smoking for All Young People Including Tourists. Here’s What Travellers Need to Know",
 								"topic": "travel",
 								"url": "http://www.euronews.com/travel/2025/11/04/maldives-bans-smoking-for-all-young-people-including-tourists-heres-what-travellers-need-t?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "3f827995-6efe-4faf-8b3e-d04316b96074",
-								"scheduled_corpus_item_id": "5490ae27-0d88-43ba-a0fd-85fa52856ae6",
-								"corpus_item_id": "3f827995-6efe-4faf-8b3e-d04316b96074",
-								"features": {
-									"t_government": 1
-								},
-								"excerpt": "Mamdani has claimed every identity available to him, except acknowledging his Hindu inheritance.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/8943da86626df8ebc94bb68027638a765c91584ff7be1af20590235f42c7db43_9932.png",
-								"isTimeSensitive": true,
-								"publisher": "Swarajya Magazine",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/f707ba37-2c5a-4375-8f49-de46bb6812fb.png",
-								"received_rank": 5,
-								"recommended_at": 1762351336063,
-								"title": "The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics",
-								"topic": "government",
-								"url": "https://swarajyamag.com/world/the-instagram-politician-zohran-mamdanis-rise-and-what-it-reveals-about-american-politics?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "af1a024c-2633-42ca-a87e-0db95cffaf09",
-								"scheduled_corpus_item_id": "da8dfc7c-deaa-4a28-b6ce-7b3a8caae2ab",
-								"corpus_item_id": "af1a024c-2633-42ca-a87e-0db95cffaf09",
-								"features": {
-									"t_society": 1
-								},
-								"excerpt": "Somewhere between paying bills and checking emails, building and maintaining close friendships slipped down the priority list.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/59a371c0af22cd7ed0fdbe74a979cd0f726ff3d24b596b9883ebdc06a95dc47c_2544.webp",
-								"isTimeSensitive": false,
-								"publisher": "VICE",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/1e841720-36fd-4d96-8e2a-2a0fb95cc317.jpeg",
-								"received_rank": 6,
-								"recommended_at": 1762351336063,
-								"title": "This Is the Average Number of Close Friends—and It’s Kind of Depressing",
-								"topic": "society",
-								"url": "https://www.vice.com/en/article/this-is-the-average-number-of-close-friends-and-its-kind-of-depressing/?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "14874276-3c44-44d0-8c17-f46b63d43724",
-								"scheduled_corpus_item_id": "f3c0dfc2-040f-4bc7-90ce-9d54444acf06",
-								"corpus_item_id": "14874276-3c44-44d0-8c17-f46b63d43724",
-								"features": {
-									"t_society-parenting": 1
-								},
-								"excerpt": "It’s that time of year again: the college admissions process for American high school seniors, where students race to prepare application essays for a chance to study at many of America’s elite colleges and universities. As a private college admissions counselor at my firm Invictus Prep, I guide a handful of students through the college […]",
-								"icon_src": null,
-								"isTimeSensitive": false,
-								"publisher": "Mind the Campus",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/029be08c-8ee9-4472-9eb4-7f44bcec25d2.jpeg",
-								"received_rank": 7,
-								"recommended_at": 1762351336063,
-								"title": "Helicopter Parenting Won’t Get Your Child Into Harvard",
-								"topic": "society-parenting",
-								"url": "https://www.mindingthecampus.org/2025/11/03/helicopter-parenting-wont-get-your-child-into-harvard/?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1127,11 +1089,125 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "The Times of India",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/4a6256a8-48ab-42d9-9eb4-88755502272c.jpeg",
-								"received_rank": 8,
-								"recommended_at": 1762351336063,
+								"received_rank": 4,
+								"recommended_at": 1762353147155,
 								"title": "India–China Trade Ties: Chinese Goods Set to Re-Enter Indian Markets — Why Government Is Allowing It?",
 								"topic": "business",
 								"url": "https://timesofindia.indiatimes.com/business/india-business/indiachina-trade-ties-chinese-goods-set-to-re-enter-indian-markets-why-government-is-allowing-it/articleshow/125073826.cms?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "207a9260-371a-4da3-9a2b-9e5570522438",
+								"scheduled_corpus_item_id": "aebf1b9a-6a12-451a-a986-d72195ecc6d2",
+								"corpus_item_id": "207a9260-371a-4da3-9a2b-9e5570522438",
+								"features": {
+									"t_career": 1
+								},
+								"excerpt": "Many employers and co-workers have voiced exasperation at Gen-Zers’ reputed resistance—if not defiance—to conforming with traditional workplace roles and demands.",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "Inc. Magazine",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/4fd9eaf4-8bcd-4cfe-aded-2bcb02324904.jpeg",
+								"received_rank": 5,
+								"recommended_at": 1762353147155,
+								"title": "Most Gen-Z Employees See Traditional Career Paths Coming to an End",
+								"topic": "career",
+								"url": "https://www.inc.com/bruce-crumley/most-gen-z-employees-see-traditional-career-paths-coming-to-an-end/91255920?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "14874276-3c44-44d0-8c17-f46b63d43724",
+								"scheduled_corpus_item_id": "f3c0dfc2-040f-4bc7-90ce-9d54444acf06",
+								"corpus_item_id": "14874276-3c44-44d0-8c17-f46b63d43724",
+								"features": {
+									"t_society-parenting": 1
+								},
+								"excerpt": "It’s that time of year again: the college admissions process for American high school seniors, where students race to prepare application essays for a chance to study at many of America’s elite colleges and universities. As a private college admissions counselor at my firm Invictus Prep, I guide a handful of students through the college […]",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "Mind the Campus",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/029be08c-8ee9-4472-9eb4-7f44bcec25d2.jpeg",
+								"received_rank": 6,
+								"recommended_at": 1762353147155,
+								"title": "Helicopter Parenting Won’t Get Your Child Into Harvard",
+								"topic": "society-parenting",
+								"url": "https://www.mindingthecampus.org/2025/11/03/helicopter-parenting-wont-get-your-child-into-harvard/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "44b4c034-4cf0-44d3-8c9f-456f7ac6c47a",
+								"scheduled_corpus_item_id": "b3383bfc-d9f6-453d-ab41-f44b2e61e6c0",
+								"corpus_item_id": "44b4c034-4cf0-44d3-8c9f-456f7ac6c47a",
+								"features": {
+									"t_finance": 1
+								},
+								"excerpt": "Luxury isn’t loud anymore. In 2026, it’s quiet, calm, and deeply personal. As one CA puts it, the ultimate status symbol is not a luxury car or a holiday abroad — it’s the peace that comes from financial stability.",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "India Today",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/a2ac659a-db83-4d3c-ad2e-ba8005882f6a.jpeg",
+								"received_rank": 7,
+								"recommended_at": 1762353147155,
+								"title": "Luxury in 2026: Why Financial Peace Is the Ultimate Status Symbol, Explains CA",
+								"topic": "finance",
+								"url": "https://www.indiatoday.in/business/personal-finance/story/luxury-in-2026-why-financial-peace-is-the-ultimate-status-symbol-explains-ca-2812804-2025-11-03?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "3f827995-6efe-4faf-8b3e-d04316b96074",
+								"scheduled_corpus_item_id": "5490ae27-0d88-43ba-a0fd-85fa52856ae6",
+								"corpus_item_id": "3f827995-6efe-4faf-8b3e-d04316b96074",
+								"features": {
+									"t_government": 1
+								},
+								"excerpt": "Mamdani has claimed every identity available to him, except acknowledging his Hindu inheritance.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/8943da86626df8ebc94bb68027638a765c91584ff7be1af20590235f42c7db43_9932.png",
+								"isTimeSensitive": true,
+								"publisher": "Swarajya Magazine",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/f707ba37-2c5a-4375-8f49-de46bb6812fb.png",
+								"received_rank": 8,
+								"recommended_at": 1762353147155,
+								"title": "The Instagram Politician: Zohran Mamdani’s Rise and What It Reveals About American Politics",
+								"topic": "government",
+								"url": "https://swarajyamag.com/world/the-instagram-politician-zohran-mamdanis-rise-and-what-it-reveals-about-american-politics?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "1e45be1c-a650-4677-afed-a2bb03cdcc51",
+								"scheduled_corpus_item_id": "0ca512b1-2bda-4216-8139-27b9fd4abdd1",
+								"corpus_item_id": "1e45be1c-a650-4677-afed-a2bb03cdcc51",
+								"features": {
+									"t_education": 1
+								},
+								"excerpt": "Nine of India’s top 10 institutions, including seven IITs, see sharp rank falls in QS Asia 2026 list even as their scores improve — a sign of stronger competition from East and Southeast Asia.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/f7e61d313a7ce7debf61bbe6a1c9680dd3e8b7c1ccd1b2f0c9fddab7cb516852_93062.ico",
+								"isTimeSensitive": true,
+								"publisher": "The Indian Express",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/1e61f0ef-417a-431c-9967-1edeec4f8731.jpeg",
+								"received_rank": 9,
+								"recommended_at": 1762353147155,
+								"title": "India’s Top IITs Slip As Universities From China, Singapore Surge Ahead: QS Asia Rankings 2026",
+								"topic": "education",
+								"url": "https://indianexpress.com/article/education/qs-asia-rankings-2026-indias-top-iits-slip-as-universities-from-china-singapore-surge-ahead-10345225/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "d48f79c1-6a52-4d78-acf3-3e585a9844fe",
+								"scheduled_corpus_item_id": "57b673c0-9ed9-4001-b36b-aeaab9d752eb",
+								"corpus_item_id": "d48f79c1-6a52-4d78-acf3-3e585a9844fe",
+								"features": {
+									"t_home": 1
+								},
+								"excerpt": "From stone-clad sunken tubs to striking monochromes, these built-in bathtub designs are worth bookmarking.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/8d3df1e947c3b44cafb0fb4887d58fc7f1b3f10c10d593d5bedf17e311d05561_309614.oct",
+								"isTimeSensitive": false,
+								"publisher": "AD India",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/99ba424d-56d3-4169-a549-21b2cc7f0d48.jpeg",
+								"received_rank": 10,
+								"recommended_at": 1762353147155,
+								"title": "7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation",
+								"topic": "home",
+								"url": "https://www.architecturaldigest.in/story/7-built-in-bathtub-designs-to-inspire-your-dream-bathroom-renovation/?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1146,30 +1222,30 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "The Atlantic",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/135600b5-c018-45aa-9f7a-c6e7e475e758.jpeg",
-								"received_rank": 9,
-								"recommended_at": 1762351336063,
+								"received_rank": 11,
+								"recommended_at": 1762353147155,
 								"title": "The Company Quietly Funneling Paywalled Articles to AI Developers",
 								"topic": "tech",
 								"url": "https://www.theatlantic.com/technology/2025/11/common-crawl-ai-training-data/684567/?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
-								"id": "366a0920-90c5-4352-986d-449f8bccc38d",
-								"scheduled_corpus_item_id": "c894fff0-100b-4c6b-9cdd-81aa1b105155",
-								"corpus_item_id": "366a0920-90c5-4352-986d-449f8bccc38d",
+								"id": "af1a024c-2633-42ca-a87e-0db95cffaf09",
+								"scheduled_corpus_item_id": "da8dfc7c-deaa-4a28-b6ce-7b3a8caae2ab",
+								"corpus_item_id": "af1a024c-2633-42ca-a87e-0db95cffaf09",
 								"features": {
-									"t_finance": 1
+									"t_society": 1
 								},
-								"excerpt": "When was the last time you checked the health of your finances? Are your savings, investments, and expenses aligned with your goals — or drifting off track? A quick yearly check-up can reveal the answers.",
-								"icon_src": null,
+								"excerpt": "Somewhere between paying bills and checking emails, building and maintaining close friendships slipped down the priority list.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/59a371c0af22cd7ed0fdbe74a979cd0f726ff3d24b596b9883ebdc06a95dc47c_2544.webp",
 								"isTimeSensitive": false,
-								"publisher": "India Today",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/98f7e387-d410-4db3-ab8b-e31f17e639fe.jpeg",
-								"received_rank": 10,
-								"recommended_at": 1762351336063,
-								"title": "Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year",
-								"topic": "finance",
-								"url": "https://www.indiatoday.in/business/personal-finance/story/is-your-money-in-good-shape-5-financial-vitals-to-check-every-year-2813233-2025-11-04?utm_source=firefox-newtab-en-intl",
+								"publisher": "VICE",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/1e841720-36fd-4d96-8e2a-2a0fb95cc317.jpeg",
+								"received_rank": 12,
+								"recommended_at": 1762353147155,
+								"title": "This Is the Average Number of Close Friends—and It’s Kind of Depressing",
+								"topic": "society",
+								"url": "https://www.vice.com/en/article/this-is-the-average-number-of-close-friends-and-its-kind-of-depressing/?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1184,68 +1260,30 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "The New York Times",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e6e50979-92e4-4f42-8119-cef93d1eb53b.jpeg",
-								"received_rank": 11,
-								"recommended_at": 1762351336063,
+								"received_rank": 13,
+								"recommended_at": 1762353147155,
 								"title": "Mushroom Juk",
 								"topic": "food",
 								"url": "https://cooking.nytimes.com/recipes/761873129-mushroom-juk?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
-								"id": "f771eac1-152d-4c75-9a99-4af69294631c",
-								"scheduled_corpus_item_id": "497f6ff7-cfe2-4f47-a7dc-65caf43eeda7",
-								"corpus_item_id": "f771eac1-152d-4c75-9a99-4af69294631c",
+								"id": "f66dc50a-70e2-4933-bca3-57f192496c91",
+								"scheduled_corpus_item_id": "48bbf28f-fb3b-4a80-b645-0d34ee99b516",
+								"corpus_item_id": "f66dc50a-70e2-4933-bca3-57f192496c91",
 								"features": {
-									"t_business": 1
+									"t_tech": 1
 								},
-								"excerpt": "Amazon, Target and UPS are laying off thousands of employees, but the reasons behind the cuts go a lot deeper than AI.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/933245505bb30ea3f2197c871633c272112466d7e0a111cfc238ea4867950db8_15406.oct",
-								"isTimeSensitive": false,
-								"publisher": "CNBC",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/12dc0099-3fc4-4491-8c8a-fbac03e5c8ff.jpeg",
-								"received_rank": 12,
-								"recommended_at": 1762351336063,
-								"title": "AI-washing and the massive layoffs hitting the economy",
-								"topic": "business",
-								"url": "https://www.cnbc.com/2025/11/04/white-collar-layoffs-ai-cost-cutting-tariffs.html?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "9dedc177-ddde-4738-a9c0-0246635468c1",
-								"scheduled_corpus_item_id": "4a4e7881-fc38-4721-981b-c9f87266e640",
-								"corpus_item_id": "9dedc177-ddde-4738-a9c0-0246635468c1",
-								"features": {
-									"t_food": 1
-								},
-								"excerpt": "When celebrity chef and former MasterChef Australia judge Gary Mehigan recently shared his take on Bengal’s ‘king of condiments’, kasundi, social media was left hungry for more.",
+								"excerpt": "While puzzling captchas—from dogs in hats to sliding jockstraps—still exist, most bot-deterring challenges have vanished into the background.",
 								"icon_src": null,
 								"isTimeSensitive": false,
-								"publisher": "Telegraph India",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/de42c4fb-b006-4d33-9e69-29e0a2aac310.jpeg",
-								"received_rank": 13,
-								"recommended_at": 1762351336063,
-								"title": "Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments",
-								"topic": "food",
-								"url": "https://www.telegraphindia.com/my-kolkata/food/from-kabiraji-to-fish-fingers-bengali-foods-that-fall-flat-without-kasundi/cid/2131231?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "9da2239a-eb71-40dd-a5b1-8f958d952567",
-								"scheduled_corpus_item_id": "3a0c0041-6f47-4e7c-9b8d-2d673089999d",
-								"corpus_item_id": "9da2239a-eb71-40dd-a5b1-8f958d952567",
-								"features": {
-									"t_education-science": 1
-								},
-								"excerpt": "Bengaluru joins Ahmedabad and Mumbai in a global initiative to combat extreme heat and redesign urban spaces for resilience.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/f70ad35f75bf5e6dcc13a06743b0bc3e1f7d0d1a3622451c8d83034cb0d82afd_986.webp",
-								"isTimeSensitive": false,
-								"publisher": "The Hindu",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/a1f4f10d-515f-422f-869a-87e72aff2770.jpeg",
+								"publisher": "WIRED",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/815ca754-38e9-4f35-93a0-70b21093aa59.jpeg",
 								"received_rank": 14,
-								"recommended_at": 1762351336063,
-								"title": "Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future",
-								"topic": "education-science",
-								"url": "https://www.thehindu.com/news/national/karnataka/bengaluru-among-3-indian-of-33-worldwide-to-reimagine-urban-spaces-for-a-hotter-future/article70240941.ece?utm_source=firefox-newtab-en-intl",
+								"recommended_at": 1762353147155,
+								"title": "The Curious Case of the Bizarre, Disappearing Captcha",
+								"topic": "tech",
+								"url": "https://www.wired.com/story/bizarre-disappearing-captcha/?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1261,67 +1299,48 @@ window.__STARTUP_STATE__ = {
 								"publisher": "CNN",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/7f4071b3-4a9d-4831-873f-9a131982f382.jpeg",
 								"received_rank": 15,
-								"recommended_at": 1762351336063,
+								"recommended_at": 1762353147155,
 								"title": "Ditch the scale and focus on fitness, experts say",
 								"topic": "health",
 								"url": "https://www.cnn.com/2025/11/04/health/fitness-vs-dieting-weight-longevity-wellness?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
-								"id": "44b4c034-4cf0-44d3-8c9f-456f7ac6c47a",
-								"scheduled_corpus_item_id": "b3383bfc-d9f6-453d-ab41-f44b2e61e6c0",
-								"corpus_item_id": "44b4c034-4cf0-44d3-8c9f-456f7ac6c47a",
+								"id": "9da2239a-eb71-40dd-a5b1-8f958d952567",
+								"scheduled_corpus_item_id": "3a0c0041-6f47-4e7c-9b8d-2d673089999d",
+								"corpus_item_id": "9da2239a-eb71-40dd-a5b1-8f958d952567",
 								"features": {
-									"t_finance": 1
+									"t_education-science": 1
 								},
-								"excerpt": "Luxury isn’t loud anymore. In 2026, it’s quiet, calm, and deeply personal. As one CA puts it, the ultimate status symbol is not a luxury car or a holiday abroad — it’s the peace that comes from financial stability.",
+								"excerpt": "Bengaluru joins Ahmedabad and Mumbai in a global initiative to combat extreme heat and redesign urban spaces for resilience.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/f70ad35f75bf5e6dcc13a06743b0bc3e1f7d0d1a3622451c8d83034cb0d82afd_986.webp",
+								"isTimeSensitive": false,
+								"publisher": "The Hindu",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/a1f4f10d-515f-422f-869a-87e72aff2770.jpeg",
+								"received_rank": 16,
+								"recommended_at": 1762353147155,
+								"title": "Bengaluru Among 3 Indian of 33 Worldwide to Reimagine Urban Spaces for a Hotter Future",
+								"topic": "education-science",
+								"url": "https://www.thehindu.com/news/national/karnataka/bengaluru-among-3-indian-of-33-worldwide-to-reimagine-urban-spaces-for-a-hotter-future/article70240941.ece?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "9dedc177-ddde-4738-a9c0-0246635468c1",
+								"scheduled_corpus_item_id": "4a4e7881-fc38-4721-981b-c9f87266e640",
+								"corpus_item_id": "9dedc177-ddde-4738-a9c0-0246635468c1",
+								"features": {
+									"t_food": 1
+								},
+								"excerpt": "When celebrity chef and former MasterChef Australia judge Gary Mehigan recently shared his take on Bengal’s ‘king of condiments’, kasundi, social media was left hungry for more.",
 								"icon_src": null,
 								"isTimeSensitive": false,
-								"publisher": "India Today",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/a2ac659a-db83-4d3c-ad2e-ba8005882f6a.jpeg",
-								"received_rank": 16,
-								"recommended_at": 1762351336063,
-								"title": "Luxury in 2026: Why Financial Peace Is the Ultimate Status Symbol, Explains CA",
-								"topic": "finance",
-								"url": "https://www.indiatoday.in/business/personal-finance/story/luxury-in-2026-why-financial-peace-is-the-ultimate-status-symbol-explains-ca-2812804-2025-11-03?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "64715667-a2b7-41f8-abe2-121d6cf45029",
-								"scheduled_corpus_item_id": "c2d4e849-ff85-49b3-94aa-d2dd9ae95b77",
-								"corpus_item_id": "64715667-a2b7-41f8-abe2-121d6cf45029",
-								"features": {
-									"t_government": 1
-								},
-								"excerpt": "The BJP has amplified rhetoric about ‘infiltrators’ on the rolls. But 85% of the ‘ineligible’ voters are clustered in four districts along the Nepal border.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/c60d4321c5330939855ea75b23282edd997410b439c0284b713fdd490f1336a5_1326.png",
-								"isTimeSensitive": true,
-								"publisher": "Scroll",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/77780118-9e63-4332-aa8c-714a2eefb396.jpeg",
+								"publisher": "Telegraph India",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/de42c4fb-b006-4d33-9e69-29e0a2aac310.jpeg",
 								"received_rank": 17,
-								"recommended_at": 1762351336063,
-								"title": "Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men",
-								"topic": "government",
-								"url": "https://scroll.in/article/1088264/barely-one-fifth-of-bihar-voters-are-foreigners-most-of-them-nepali-women-married-to-indian-men?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "d48f79c1-6a52-4d78-acf3-3e585a9844fe",
-								"scheduled_corpus_item_id": "57b673c0-9ed9-4001-b36b-aeaab9d752eb",
-								"corpus_item_id": "d48f79c1-6a52-4d78-acf3-3e585a9844fe",
-								"features": {
-									"t_home": 1
-								},
-								"excerpt": "From stone-clad sunken tubs to striking monochromes, these built-in bathtub designs are worth bookmarking.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/8d3df1e947c3b44cafb0fb4887d58fc7f1b3f10c10d593d5bedf17e311d05561_309614.oct",
-								"isTimeSensitive": false,
-								"publisher": "AD India",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/99ba424d-56d3-4169-a549-21b2cc7f0d48.jpeg",
-								"received_rank": 18,
-								"recommended_at": 1762351336063,
-								"title": "7 Built-in Bathtub Designs to Inspire Your Dream Bathroom Renovation",
-								"topic": "home",
-								"url": "https://www.architecturaldigest.in/story/7-built-in-bathtub-designs-to-inspire-your-dream-bathroom-renovation/?utm_source=firefox-newtab-en-intl",
+								"recommended_at": 1762353147155,
+								"title": "Five Bengali Dishes That Fall Flat Without Kasundi — Bengal’s King of Condiments",
+								"topic": "food",
+								"url": "https://www.telegraphindia.com/my-kolkata/food/from-kabiraji-to-fish-fingers-bengali-foods-that-fall-flat-without-kasundi/cid/2131231?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1336,11 +1355,106 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "Inc. Magazine",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/f412054c-2da1-40cd-aae7-dd55becc0992.jpeg",
-								"received_rank": 19,
-								"recommended_at": 1762351336063,
+								"received_rank": 18,
+								"recommended_at": 1762353147155,
 								"title": "MIT Neuroscience Says This Is What Happens to Your Brain Without Enough Sleep",
 								"topic": "education-science",
 								"url": "https://www.inc.com/bill-murphy-jr/mit-neuroscience-says-this-is-what-happens-to-your-brain-without-enough-sleep/91260609?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "f771eac1-152d-4c75-9a99-4af69294631c",
+								"scheduled_corpus_item_id": "497f6ff7-cfe2-4f47-a7dc-65caf43eeda7",
+								"corpus_item_id": "f771eac1-152d-4c75-9a99-4af69294631c",
+								"features": {
+									"t_business": 1
+								},
+								"excerpt": "Amazon, Target and UPS are laying off thousands of employees, but the reasons behind the cuts go a lot deeper than AI.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/933245505bb30ea3f2197c871633c272112466d7e0a111cfc238ea4867950db8_15406.oct",
+								"isTimeSensitive": false,
+								"publisher": "CNBC",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/12dc0099-3fc4-4491-8c8a-fbac03e5c8ff.jpeg",
+								"received_rank": 19,
+								"recommended_at": 1762353147155,
+								"title": "AI-washing and the massive layoffs hitting the economy",
+								"topic": "business",
+								"url": "https://www.cnbc.com/2025/11/04/white-collar-layoffs-ai-cost-cutting-tariffs.html?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "64715667-a2b7-41f8-abe2-121d6cf45029",
+								"scheduled_corpus_item_id": "c2d4e849-ff85-49b3-94aa-d2dd9ae95b77",
+								"corpus_item_id": "64715667-a2b7-41f8-abe2-121d6cf45029",
+								"features": {
+									"t_government": 1
+								},
+								"excerpt": "The BJP has amplified rhetoric about ‘infiltrators’ on the rolls. But 85% of the ‘ineligible’ voters are clustered in four districts along the Nepal border.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/c60d4321c5330939855ea75b23282edd997410b439c0284b713fdd490f1336a5_1326.png",
+								"isTimeSensitive": true,
+								"publisher": "Scroll",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/77780118-9e63-4332-aa8c-714a2eefb396.jpeg",
+								"received_rank": 20,
+								"recommended_at": 1762353147155,
+								"title": "Barely 0.012% of Bihar Voters Are ‘Foreigners’, Most Are Nepali Women Married to Indian Men",
+								"topic": "government",
+								"url": "https://scroll.in/article/1088264/barely-one-fifth-of-bihar-voters-are-foreigners-most-of-them-nepali-women-married-to-indian-men?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "6f065940-85df-422d-9441-28eae8b4ea8d",
+								"scheduled_corpus_item_id": "703b3732-2762-4543-aa32-f06f6ef9c0ea",
+								"corpus_item_id": "6f065940-85df-422d-9441-28eae8b4ea8d",
+								"features": {
+									"t_home": 1
+								},
+								"excerpt": "Looking to add a pop of colour to your interiors? Take inspiration from these colour combination ideas that are AD India and AD100 approved.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/8d3df1e947c3b44cafb0fb4887d58fc7f1b3f10c10d593d5bedf17e311d05561_309614.oct",
+								"isTimeSensitive": false,
+								"publisher": "AD India",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/690bf180-9182-4b0d-a379-6c0421d16469.jpeg",
+								"received_rank": 21,
+								"recommended_at": 1762353147155,
+								"title": "7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors",
+								"topic": "home",
+								"url": "https://www.architecturaldigest.in/story/colour-combination-ideas-that-ad100-designers-swear-by-for-home-interiors/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "ad826305-8d8d-441f-8af0-e11b88b05fb3",
+								"scheduled_corpus_item_id": "f2046463-d679-43e6-b5ba-5bbb8149bc44",
+								"corpus_item_id": "ad826305-8d8d-441f-8af0-e11b88b05fb3",
+								"features": {
+									"t_education": 1
+								},
+								"excerpt": "What two new books on the English Renaissance reveal about the appeal of speculative history",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/be51ae18a8eef2024d43939444d387d010b94cb958609dfe265de46cee3fbaa3_2172.png",
+								"isTimeSensitive": false,
+								"publisher": "The Atlantic",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/47169c01-0ae6-416f-a186-f1d3dcc2079d.jpeg",
+								"received_rank": 22,
+								"recommended_at": 1762353147155,
+								"title": "The Stubborn Myth of the Literary Genius",
+								"topic": "education",
+								"url": "https://www.theatlantic.com/books/2025/11/shakespeare-marlowe-and-myth-literary-genius/684797/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "366a0920-90c5-4352-986d-449f8bccc38d",
+								"scheduled_corpus_item_id": "c894fff0-100b-4c6b-9cdd-81aa1b105155",
+								"corpus_item_id": "366a0920-90c5-4352-986d-449f8bccc38d",
+								"features": {
+									"t_finance": 1
+								},
+								"excerpt": "When was the last time you checked the health of your finances? Are your savings, investments, and expenses aligned with your goals — or drifting off track? A quick yearly check-up can reveal the answers.",
+								"icon_src": null,
+								"isTimeSensitive": false,
+								"publisher": "India Today",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/98f7e387-d410-4db3-ab8b-e31f17e639fe.jpeg",
+								"received_rank": 23,
+								"recommended_at": 1762353147155,
+								"title": "Is Your Money in Good Shape? 5 Financial Vitals to Check Every Year",
+								"topic": "finance",
+								"url": "https://www.indiatoday.in/business/personal-finance/story/is-your-money-in-good-shape-5-financial-vitals-to-check-every-year-2813233-2025-11-04?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1355,8 +1469,8 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "Psychology Today",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/38c1d576-12a5-4dea-822c-7c2ba423809b.webp",
-								"received_rank": 20,
-								"recommended_at": 1762351336063,
+								"received_rank": 24,
+								"recommended_at": 1762353147155,
 								"title": "How Self-Compassion Protects Against Quiet Cracking ",
 								"topic": "society",
 								"url": "https://www.psychologytoday.com/us/blog/from-functioning-to-flourishing/202511/how-self-compassion-protects-against-quiet-cracking?utm_source=firefox-newtab-en-intl",
@@ -1374,106 +1488,11 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "Fast Company",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/c8e0bc72-43f0-4194-8a25-75cdccabc1a2.jpeg",
-								"received_rank": 21,
-								"recommended_at": 1762351336063,
+								"received_rank": 25,
+								"recommended_at": 1762353147155,
 								"title": "Three Invisible Problems Draining Your Team’s Performance",
 								"topic": "career",
 								"url": "https://www.fastcompany.com/91428118/three-invisible-problems-draining-your-teams-performacne?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "6f065940-85df-422d-9441-28eae8b4ea8d",
-								"scheduled_corpus_item_id": "703b3732-2762-4543-aa32-f06f6ef9c0ea",
-								"corpus_item_id": "6f065940-85df-422d-9441-28eae8b4ea8d",
-								"features": {
-									"t_home": 1
-								},
-								"excerpt": "Looking to add a pop of colour to your interiors? Take inspiration from these colour combination ideas that are AD India and AD100 approved.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/8d3df1e947c3b44cafb0fb4887d58fc7f1b3f10c10d593d5bedf17e311d05561_309614.oct",
-								"isTimeSensitive": false,
-								"publisher": "AD India",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/690bf180-9182-4b0d-a379-6c0421d16469.jpeg",
-								"received_rank": 22,
-								"recommended_at": 1762351336063,
-								"title": "7 Colour Combination Ideas That AD100 Designers Swear by for Home Interiors",
-								"topic": "home",
-								"url": "https://www.architecturaldigest.in/story/colour-combination-ideas-that-ad100-designers-swear-by-for-home-interiors/?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "1e45be1c-a650-4677-afed-a2bb03cdcc51",
-								"scheduled_corpus_item_id": "0ca512b1-2bda-4216-8139-27b9fd4abdd1",
-								"corpus_item_id": "1e45be1c-a650-4677-afed-a2bb03cdcc51",
-								"features": {
-									"t_education": 1
-								},
-								"excerpt": "Nine of India’s top 10 institutions, including seven IITs, see sharp rank falls in QS Asia 2026 list even as their scores improve — a sign of stronger competition from East and Southeast Asia.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/f7e61d313a7ce7debf61bbe6a1c9680dd3e8b7c1ccd1b2f0c9fddab7cb516852_93062.ico",
-								"isTimeSensitive": true,
-								"publisher": "The Indian Express",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/1e61f0ef-417a-431c-9967-1edeec4f8731.jpeg",
-								"received_rank": 23,
-								"recommended_at": 1762351336063,
-								"title": "India’s Top IITs Slip As Universities From China, Singapore Surge Ahead: QS Asia Rankings 2026",
-								"topic": "education",
-								"url": "https://indianexpress.com/article/education/qs-asia-rankings-2026-indias-top-iits-slip-as-universities-from-china-singapore-surge-ahead-10345225/?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "ad826305-8d8d-441f-8af0-e11b88b05fb3",
-								"scheduled_corpus_item_id": "f2046463-d679-43e6-b5ba-5bbb8149bc44",
-								"corpus_item_id": "ad826305-8d8d-441f-8af0-e11b88b05fb3",
-								"features": {
-									"t_education": 1
-								},
-								"excerpt": "What two new books on the English Renaissance reveal about the appeal of speculative history",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/be51ae18a8eef2024d43939444d387d010b94cb958609dfe265de46cee3fbaa3_2172.png",
-								"isTimeSensitive": false,
-								"publisher": "The Atlantic",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/47169c01-0ae6-416f-a186-f1d3dcc2079d.jpeg",
-								"received_rank": 24,
-								"recommended_at": 1762351336063,
-								"title": "The Stubborn Myth of the Literary Genius",
-								"topic": "education",
-								"url": "https://www.theatlantic.com/books/2025/11/shakespeare-marlowe-and-myth-literary-genius/684797/?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "f66dc50a-70e2-4933-bca3-57f192496c91",
-								"scheduled_corpus_item_id": "48bbf28f-fb3b-4a80-b645-0d34ee99b516",
-								"corpus_item_id": "f66dc50a-70e2-4933-bca3-57f192496c91",
-								"features": {
-									"t_tech": 1
-								},
-								"excerpt": "While puzzling captchas—from dogs in hats to sliding jockstraps—still exist, most bot-deterring challenges have vanished into the background.",
-								"icon_src": null,
-								"isTimeSensitive": false,
-								"publisher": "WIRED",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/815ca754-38e9-4f35-93a0-70b21093aa59.jpeg",
-								"received_rank": 25,
-								"recommended_at": 1762351336063,
-								"title": "The Curious Case of the Bizarre, Disappearing Captcha",
-								"topic": "tech",
-								"url": "https://www.wired.com/story/bizarre-disappearing-captcha/?utm_source=firefox-newtab-en-intl",
-								"score": 1
-							},
-							{
-								"id": "079496b8-1164-4b3e-8b4c-fca11e619abb",
-								"scheduled_corpus_item_id": "f2e01170-01bb-4251-9c62-c631740359a2",
-								"corpus_item_id": "079496b8-1164-4b3e-8b4c-fca11e619abb",
-								"features": {
-									"t_arts": 1
-								},
-								"excerpt": "Vampires reflect the prejudices of their times.",
-								"icon_src": "https://merino-images.services.mozilla.com/favicons/893396eaa6fda2f65ae0dc35f7d2b021e634ffff35978ce4240cdd7ff9eedb6a_257164.png",
-								"isTimeSensitive": false,
-								"publisher": "The Conversation",
-								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e9ce4c78-486f-4169-a0ee-fe81e29618f1.jpeg",
-								"received_rank": 26,
-								"recommended_at": 1762351336063,
-								"title": "A Brief History of Comic Book Vampires – Including a Homage to Donald Trump",
-								"topic": "arts",
-								"url": "https://theconversation.com/a-brief-history-of-comic-book-vampires-including-a-homage-to-donald-trump-266188?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							},
 							{
@@ -1488,11 +1507,30 @@ window.__STARTUP_STATE__ = {
 								"isTimeSensitive": false,
 								"publisher": "Condé Nast Traveller India",
 								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/dbd46b68-a9e6-4a7f-b2d2-5cc37cb88a96.jpeg",
-								"received_rank": 27,
-								"recommended_at": 1762351336063,
+								"received_rank": 26,
+								"recommended_at": 1762353147155,
 								"title": "How Two Coastal Cities—Mumbai and Miami—Find Each Other Through Art Deco",
 								"topic": "travel",
 								"url": "https://www.cntraveller.in/story/how-two-coastal-cities-mumbai-and-miami-find-each-other-through-art-deco/?utm_source=firefox-newtab-en-intl",
+								"score": 1
+							},
+							{
+								"id": "079496b8-1164-4b3e-8b4c-fca11e619abb",
+								"scheduled_corpus_item_id": "f2e01170-01bb-4251-9c62-c631740359a2",
+								"corpus_item_id": "079496b8-1164-4b3e-8b4c-fca11e619abb",
+								"features": {
+									"t_arts": 1
+								},
+								"excerpt": "Vampires reflect the prejudices of their times.",
+								"icon_src": "https://merino-images.services.mozilla.com/favicons/893396eaa6fda2f65ae0dc35f7d2b021e634ffff35978ce4240cdd7ff9eedb6a_257164.png",
+								"isTimeSensitive": false,
+								"publisher": "The Conversation",
+								"raw_image_src": "https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/e9ce4c78-486f-4169-a0ee-fe81e29618f1.jpeg",
+								"received_rank": 27,
+								"recommended_at": 1762353147155,
+								"title": "A Brief History of Comic Book Vampires – Including a Homage to Donald Trump",
+								"topic": "arts",
+								"url": "https://theconversation.com/a-brief-history-of-comic-book-vampires-including-a-homage-to-donald-trump-266188?utm_source=firefox-newtab-en-intl",
 								"score": 1
 							}
 						],
@@ -1507,7 +1545,10 @@ window.__STARTUP_STATE__ = {
 			"feed": {
 				"ee5fd805-5f37-45a4-8ea6-a02a26f27dc9": 1762268500325,
 				"fc4309fd-c633-4448-b327-e3cfc7627dc4": 1762268500326,
-				"ba445c91-8bbf-456e-96f9-b6cd79b8545f": 1762268500328
+				"ba445c91-8bbf-456e-96f9-b6cd79b8545f": 1762268500328,
+				"4ff48580-1c84-4e3d-baa2-11d11a786042": 1762352803688,
+				"5348b3e7-5d1d-4ce3-83b4-d48b763f7f30": 1762352803689,
+				"207a9260-371a-4da3-9a2b-9e5570522438": 1762352803691
 			}
 		},
 		"blocks": {},
@@ -2657,4 +2698,4 @@ window.__STARTUP_STATE__ = {
 	}
 };
 
-������           iX�Hϩ_����       :about:home alt-data 1;63573,script version 20251028100515  qk
+߻�`�           i_�HϮF����       :about:home alt-data 1;74990,script version 20251028100515  �d
