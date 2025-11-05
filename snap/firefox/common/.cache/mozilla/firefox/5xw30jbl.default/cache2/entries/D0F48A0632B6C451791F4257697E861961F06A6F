@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="chrome://browser/content/contentSearchUI.css" />
     <link rel="stylesheet" href="chrome://newtab/content/css/activity-stream.css" />
   </head>
-  <!-- Cached: Wed, 05 Nov 2025 14:37:32 GMT -->
+  <!-- Cached: Wed, 05 Nov 2025 14:58:49 GMT -->
   <body class="activity-stream">
     <div id="header-asrouter-container" role="presentation"></div>
     <div id="root">
@@ -320,7 +320,7 @@ window.__STARTUP_STATE__ = {
 		"rows": [
 			{
 				"bookmarkGuid": null,
-				"frecency": 2300,
+				"frecency": 2243,
 				"guid": "bms4W3wiASoY",
 				"lastVisitDate": 1762349509980,
 				"title": "SSH and GPG keys",
@@ -339,7 +339,7 @@ window.__STARTUP_STATE__ = {
 			},
 			{
 				"bookmarkGuid": null,
-				"frecency": 200,
+				"frecency": 195,
 				"guid": "Qxss15SDErLi",
 				"lastVisitDate": 1762352822928,
 				"title": "Log in or sign up - OpenAI",
@@ -358,7 +358,7 @@ window.__STARTUP_STATE__ = {
 			},
 			{
 				"bookmarkGuid": null,
-				"frecency": 140,
+				"frecency": 137,
 				"guid": "L6UqlncwW7DR",
 				"lastVisitDate": 1762352873260,
 				"title": "ChatGPT",
@@ -853,7 +853,7 @@ window.__STARTUP_STATE__ = {
 		"waitingForSpoc": true
 	},
 	"Personalization": {
-		"lastUpdated": 1762268139324,
+		"lastUpdated": 1762354536158,
 		"initialized": true
 	},
 	"InferredPersonalization": {
@@ -2698,4 +2698,4 @@ window.__STARTUP_STATE__ = {
 	}
 };
 
-¼¿Ey"5           ia,HÏ¯ÿÿÿÿ       :about:home alt-data 1;74990,script version 20251028100515  îd
+bëyH           if)HÏ²‹ÿÿÿÿ       :about:home alt-data 1;74990,script version 20251028100515  îd

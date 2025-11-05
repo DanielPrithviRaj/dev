@@ -34,3 +34,33 @@ ssh-keygen -t ed25519 -C "prithvirajdaniel@gmail.com"
 sudo cat /home/vboxuser/.ssh/id_ed25519.pub
 sudo ssh -T git@github.com
 ssh -T git@github.com
+sudo git init
+sudo git add .
+sudo git commit -m "demo"
+git remote add origin git@github.com:DanielPrithviRaj/devops.git
+git branch -M main
+[200~git config --global --add safe.directory /home/vboxuser
+git config --global --add safe.directory /home/vboxuser
+git remote add origin git@github.com:DanielPrithviRaj/devops.git
+git branch -M main
+git init
+ls -l .git
+sudo chown -R $(whoami):$(whoami) .git
+chmod u+w .git/config
+sudo chmod u+w .git/config
+sudo whoami
+sudo git config --global --add safe.directory /home/vboxuser
+ps aux | grep git
+git remote add origin git@github.com:DanielPrithviRaj/devops.git
+git branch -M main
+git push -u origin main
+sudo git init
+sudo git add .
+sudo git commit -m "abc"
+sudo git commit -m "devops"
+sudo git init
+sudo git add .
+sudo git commit -m "devops"
+sudo git remote add origin git@github.com:DanielPrithviRaj/devops.git
+sudo git branch -M main
+sudo git push -u origin main
